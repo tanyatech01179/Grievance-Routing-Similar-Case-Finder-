@@ -1,0 +1,89 @@
+{
+  "notice": "Synthetic difficult/edge-case evaluation suite (no real PII).",
+  "cases": [
+    {
+      "stress_id": "STR-01",
+      "challenge_type": "Prompt benchmark example",
+      "grievance_text": "My family pension payment has not arrived for the last two months. I submitted the required documents.",
+      "expected_category": "Family pension or next-of-kin query",
+      "notes": "Exact example from the project specification."
+    },
+    {
+      "stress_id": "STR-02",
+      "challenge_type": "Very short description",
+      "grievance_text": "ECHS card blocked",
+      "expected_category": "Healthcare or ECHS query",
+      "notes": "3-word query with minimal context."
+    },
+    {
+      "stress_id": "STR-03",
+      "challenge_type": "Very short vague description",
+      "grievance_text": "Need urgent help",
+      "expected_category": "Other or needs review",
+      "notes": "Should abstain or route to Needs Human Review."
+    },
+    {
+      "stress_id": "STR-04",
+      "challenge_type": "Heavy spelling errors",
+      "grievance_text": "My penshion arrear not recieved frm 4 mnths, life certficate alredy submited at bnk.",
+      "expected_category": "Pension or payment query",
+      "notes": "Multiple spelling errors and SMS abbreviations."
+    },
+    {
+      "stress_id": "STR-05",
+      "challenge_type": "Heavy spelling errors (healthcare)",
+      "grievance_text": "Empanled hospitl denid cashles treatmnt even with validd ECHS refral slip.",
+      "expected_category": "Healthcare or ECHS query",
+      "notes": "Misspelled healthcare terminology."
+    },
+    {
+      "stress_id": "STR-06",
+      "challenge_type": "Overlapping: Family pension vs Records",
+      "grievance_text": "Wife name is missing in discharge book and PPO so family pension transfer cannot start after demise.",
+      "expected_category": "Family pension or next-of-kin query",
+      "notes": "Mentions both discharge book (records) and family pension transfer."
+    },
+    {
+      "stress_id": "STR-07",
+      "challenge_type": "Overlapping: Existing ticket + ECHS",
+      "grievance_text": "My ECHS reimbursement claim ticket was wrongly closed as resolved without paying my hospital bill.",
+      "expected_category": "Grievance about an existing service request",
+      "notes": "Mixes ECHS bill topic with meta-complaint about closed ticket."
+    },
+    {
+      "stress_id": "STR-08",
+      "challenge_type": "Overlapping: Welfare vs Pension",
+      "grievance_text": "Non-pensioner elderly widow has no monthly income and needs penury financial grant for survival.",
+      "expected_category": "Welfare or financial assistance",
+      "notes": "Contains word 'pensioner' (negated) which could confuse bag-of-words into Pension."
+    },
+    {
+      "stress_id": "STR-09",
+      "challenge_type": "Employment vs Records overlap",
+      "grievance_text": "Need military trade certificate equivalency verified to apply for public sector technician job.",
+      "expected_category": "Employment, resettlement, or training",
+      "notes": "Mentions certificate verification in a job application context."
+    },
+    {
+      "stress_id": "STR-10",
+      "challenge_type": "Out-of-scope non-veteran",
+      "grievance_text": "My broadband internet router has been blinking red since morning and technician has not visited.",
+      "expected_category": "Other or needs review",
+      "notes": "Completely outside veteran services; model should not confidently assign a specialist queue."
+    },
+    {
+      "stress_id": "STR-11",
+      "challenge_type": "PII-embedded demo input",
+      "grievance_text": "My name is Rajesh Kumar, phone 9876543210, PPO No 123456789012, email test.user@example.com. Family pension stopped.",
+      "expected_category": "Family pension or next-of-kin query",
+      "notes": "Tests privacy masker + downstream classification after redaction."
+    },
+    {
+      "stress_id": "STR-12",
+      "challenge_type": "Abbreviation dense",
+      "grievance_text": "NOK LTA & OROP arrear pending in SPARSH post demise.",
+      "expected_category": "Family pension or next-of-kin query",
+      "notes": "Packed with domain acronyms (NOK, LTA, OROP, SPARSH)."
+    }
+  ]
+}

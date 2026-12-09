@@ -1,0 +1,3048 @@
+{
+  "notice": "Evaluation computed on 100% synthetic data using scenario-grouped 5-fold CV (no template leakage).",
+  "classification": {
+    "n_splits": 5,
+    "total_cases": 257,
+    "confidence_threshold": 0.36,
+    "min_margin_threshold": 0.06,
+    "categories": [
+      "Pension or payment query",
+      "Family pension or next-of-kin query",
+      "Healthcare or ECHS query",
+      "Records or documentation",
+      "Welfare or financial assistance",
+      "Employment, resettlement, or training",
+      "Grievance about an existing service request",
+      "Other or needs review"
+    ],
+    "models": {
+      "tfidf_word_logreg": {
+        "label": "Word TF-IDF (1-2) + Logistic Regression",
+        "macro_f1": 0.7727,
+        "weighted_f1": 0.7867,
+        "accuracy": 0.7977,
+        "mean_confidence": 0.4214,
+        "predicted_other_count": 15,
+        "routed_needs_human_review_count": 121,
+        "routed_needs_human_review_pct": 47.08,
+        "per_category": {
+          "Pension or payment query": {
+            "precision": 0.7447,
+            "recall": 0.8537,
+            "f1": 0.7955,
+            "support": 41
+          },
+          "Family pension or next-of-kin query": {
+            "precision": 0.9211,
+            "recall": 0.9459,
+            "f1": 0.9333,
+            "support": 37
+          },
+          "Healthcare or ECHS query": {
+            "precision": 0.8421,
+            "recall": 0.8889,
+            "f1": 0.8649,
+            "support": 36
+          },
+          "Records or documentation": {
+            "precision": 0.7778,
+            "recall": 0.875,
+            "f1": 0.8235,
+            "support": 32
+          },
+          "Welfare or financial assistance": {
+            "precision": 0.8485,
+            "recall": 0.9333,
+            "f1": 0.8889,
+            "support": 30
+          },
+          "Employment, resettlement, or training": {
+            "precision": 0.7083,
+            "recall": 0.5667,
+            "f1": 0.6296,
+            "support": 30
+          },
+          "Grievance about an existing service request": {
+            "precision": 0.8462,
+            "recall": 0.8462,
+            "f1": 0.8462,
+            "support": 26
+          },
+          "Other or needs review": {
+            "precision": 0.5333,
+            "recall": 0.32,
+            "f1": 0.4,
+            "support": 25
+          }
+        },
+        "confusion_matrix": [
+          [
+            35,
+            3,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            35,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            32,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            28,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            28,
+            2,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            1,
+            4,
+            2,
+            17,
+            0,
+            3
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            22,
+            2
+          ],
+          [
+            4,
+            0,
+            3,
+            2,
+            0,
+            4,
+            4,
+            8
+          ]
+        ],
+        "misclassified_examples": [
+          {
+            "case_id": "SYN-0009",
+            "scenario_group": "pen_03_life_cert_sync",
+            "grievance_text": "Submitted my annual Jeevan Pramaan life certificate in November, yet pension is still on hold.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.2929,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0021",
+            "scenario_group": "pen_06_commutation_recovery",
+            "grievance_text": "When will full pension restoration start? Deduction continues even after 15-year mark passed.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.2558,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0022",
+            "scenario_group": "pen_06_commutation_recovery",
+            "grievance_text": "Commutation recovery should have ended last August; extra deductions need refund.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.2723,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0033",
+            "scenario_group": "pen_10_agif_or_final_settlement",
+            "grievance_text": "Retirement gratuity balance and final leave encashment credit have not arrived six months post release.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.1821,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0034",
+            "scenario_group": "pen_10_agif_or_final_settlement",
+            "grievance_text": "Final settlement of terminal pay dues after discharge is partially withheld without explanation.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.2555,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0037",
+            "scenario_group": "pen_11_const_allowance",
+            "grievance_text": "CAA allowance stopped after annual pension revision.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.2773,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0053",
+            "scenario_group": "fam_03_nok_endorsement",
+            "grievance_text": "Wife's date of birth is printed wrong in PPO family details section.",
+            "true_category": "Family pension or next-of-kin query",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.2422,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0078",
+            "scenario_group": "fam_11_lifetime_arrears_lta",
+            "grievance_text": "Submitted legal heir certificate for deceased father's unpaid pension balance.",
+            "true_category": "Family pension or next-of-kin query",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.2867,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0087",
+            "scenario_group": "hlt_03_reimbursement_claim",
+            "grievance_text": "Submitted emergency hospitalization medical reimbursement bills eight months ago; still no payment.",
+            "true_category": "Healthcare or ECHS query",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.2344,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0089",
+            "scenario_group": "hlt_03_reimbursement_claim",
+            "grievance_text": "Partial reimbursement approved for knee surgery, remaining pharmacy bills were cut unfairly.",
+            "true_category": "Healthcare or ECHS query",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.2303,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0096",
+            "scenario_group": "hlt_05_referral_bottleneck",
+            "grievance_text": "Referral for dialysis continuation requires repeated weekly visits by wheelchair-bound veteran.",
+            "true_category": "Healthcare or ECHS query",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.2457,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0109",
+            "scenario_group": "hlt_10_card_data_error",
+            "grievance_text": "My wife's photo and blood group are printed wrong on the new ECHS smart card.",
+            "true_category": "Healthcare or ECHS query",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.2457,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0126",
+            "scenario_group": "rec_04_esm_id_card",
+            "grievance_text": "Applied at Zila Sainik Board for ESM identity card three months back; card not issued yet.",
+            "true_category": "Records or documentation",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.316,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0127",
+            "scenario_group": "rec_04_esm_id_card",
+            "grievance_text": "Widow identity card renewal at RSB is pending biometric verification.",
+            "true_category": "Records or documentation",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.1863,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0139",
+            "scenario_group": "rec_08_zsb_transfer",
+            "grievance_text": "Sainik board online portal still shows my old district address and blocks state documentation.",
+            "true_category": "Records or documentation",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.202,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0140",
+            "scenario_group": "rec_08_zsb_transfer",
+            "grievance_text": "Inter-state Sainik welfare registration transfer pending verification.",
+            "true_category": "Records or documentation",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.2258,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0158",
+            "scenario_group": "wlf_03_penury_non_pensioner",
+            "grievance_text": "Non-pensioner veteran hardship stipend stopped after portal update.",
+            "true_category": "Welfare or financial assistance",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.1809,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0171",
+            "scenario_group": "wlf_08_hostel_subsidy",
+            "grievance_text": "Hostel subsidy for veteran's child studying in Sainik hostel is pending since last term.",
+            "true_category": "Welfare or financial assistance",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.1854,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0177",
+            "scenario_group": "emp_01_trade_equivalency",
+            "grievance_text": "Need civilian qualification equivalency certificate for my military vehicle mechanic trade to apply for PSU job.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.2494,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0178",
+            "scenario_group": "emp_01_trade_equivalency",
+            "grievance_text": "Recruiter rejected my army signals trade diploma; need official equivalency letter for civilian post.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.2588,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0180",
+            "scenario_group": "emp_01_trade_equivalency",
+            "grievance_text": "Electrical trade certificate from service not recognized by state recruitment board.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.438,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0184",
+            "scenario_group": "emp_02_dgr_resettlement_course",
+            "grievance_text": "Training stipend / seat confirmation for vocational reskilling batch is pending.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.2561,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0185",
+            "scenario_group": "emp_03_esm_quota_verification",
+            "grievance_text": "Bank exam interview panel questioned my ESM quota eligibility because I retired before 15 years.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.2935,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0187",
+            "scenario_group": "emp_03_esm_quota_verification",
+            "grievance_text": "Employer denied age relaxation benefit under ESM category despite valid discharge papers.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.1943,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0195",
+            "scenario_group": "emp_06_pay_fixation_reemployed",
+            "grievance_text": "Re-employed in a public sector bank as clerk, but prior military service pay fixation is not done.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.4209,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0196",
+            "scenario_group": "emp_06_pay_fixation_reemployed",
+            "grievance_text": "Civil employer has not counted my past armed forces service for pension/pay protection.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.3241,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0197",
+            "scenario_group": "emp_06_pay_fixation_reemployed",
+            "grievance_text": "Pay fixation anomaly for ex-serviceman re-employed in central government office.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.1977,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0200",
+            "scenario_group": "emp_07_entrepreneurship_loan",
+            "grievance_text": "Need guidance on entrepreneurship subsidy for setting up dairy farm post retirement.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.1829,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0201",
+            "scenario_group": "emp_08_skill_cert_it_driver",
+            "grievance_text": "Want to convert military heavy-vehicle driving license into civilian commercial transport permit.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.2224,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0205",
+            "scenario_group": "emp_09_campus_placement_family",
+            "grievance_text": "Dependent son of deceased soldier asking about compassionate appointment queue status.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.2441,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0206",
+            "scenario_group": "emp_09_campus_placement_family",
+            "grievance_text": "Resettlement training enrollment request for spouse of disabled veteran.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.304,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0217",
+            "scenario_group": "req_03_wrong_department_pingpong",
+            "grievance_text": "Record office and bank keep blaming each other on my active grievance ID.",
+            "true_category": "Grievance about an existing service request",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.4409,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0223",
+            "scenario_group": "req_05_escalation_request",
+            "grievance_text": "Need urgent review of my long-pending complaint number stuck since last year.",
+            "true_category": "Grievance about an existing service request",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.2749,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0229",
+            "scenario_group": "req_07_helpline_behavior",
+            "grievance_text": "Helpdesk refused to give written receipt or token number for my follow-up visit.",
+            "true_category": "Grievance about an existing service request",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.2104,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0230",
+            "scenario_group": "req_08_duplicate_merge",
+            "grievance_text": "Accidentally lodged two tickets for the same issue; one got closed and the other is stuck.",
+            "true_category": "Grievance about an existing service request",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.1921,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0235",
+            "scenario_group": "oth_01_vague_short",
+            "grievance_text": "Everything is pending since long time, please do needful.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Grievance about an existing service request",
+            "confidence": 0.2116,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0236",
+            "scenario_group": "oth_01_vague_short",
+            "grievance_text": "Urgent problem need support today.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Grievance about an existing service request",
+            "confidence": 0.2035,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0238",
+            "scenario_group": "oth_02_non_veteran_civic",
+            "grievance_text": "Railway ticket refund from last month has not come to my credit card.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.2611,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0240",
+            "scenario_group": "oth_03_multi_domain_bundle",
+            "grievance_text": "I need pension correction, new ECHS card, daughter scholarship, and a security job all together.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.4485,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0241",
+            "scenario_group": "oth_03_multi_domain_bundle",
+            "grievance_text": "Lost my discharge book, hospital refused card, pension stopped, and old ticket closed too.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.3286,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0242",
+            "scenario_group": "oth_03_multi_domain_bundle",
+            "grievance_text": "Not sure which office handles ECHS card, education grant, and trade certificate together.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.3663,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0243",
+            "scenario_group": "oth_04_garbled_incomplete",
+            "grievance_text": "Forwarded message: see attached photo regarding status update.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Grievance about an existing service request",
+            "confidence": 0.2058,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0244",
+            "scenario_group": "oth_04_garbled_incomplete",
+            "grievance_text": "Ref letter dated 14th as discussed on phone yesterday thanks.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.2978,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0246",
+            "scenario_group": "oth_05_canteen_stock_or_club",
+            "grievance_text": "Local CSD canteen parking gate closes too early on Saturdays for senior citizens.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.2245,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0249",
+            "scenario_group": "oth_06_legal_land_dispute",
+            "grievance_text": "Neighbor encroached on my agricultural farmland boundary in village while I was posted away.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.1976,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0250",
+            "scenario_group": "oth_06_legal_land_dispute",
+            "grievance_text": "Need police protection and revenue court date for ancestral property dispute.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.1757,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0251",
+            "scenario_group": "oth_06_legal_land_dispute",
+            "grievance_text": "Landlord is refusing to return house rent deposit after retirement move.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.2372,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0252",
+            "scenario_group": "oth_07_general_inquiry_no_domain",
+            "grievance_text": "I am newly retired and just want an overview of what veteran portals exist.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.2771,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0253",
+            "scenario_group": "oth_07_general_inquiry_no_domain",
+            "grievance_text": "Forgot my portal password and registered mobile OTP is not coming.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.199,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0254",
+            "scenario_group": "oth_07_general_inquiry_no_domain",
+            "grievance_text": "Which office should I visit in my district for general veteran guidance?",
+            "true_category": "Other or needs review",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.1584,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0255",
+            "scenario_group": "oth_08_unclear_acronym_only",
+            "grievance_text": "Status of Form B and annexure 3 submission?",
+            "true_category": "Other or needs review",
+            "predicted_category": "Grievance about an existing service request",
+            "confidence": 0.1887,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0257",
+            "scenario_group": "oth_08_unclear_acronym_only",
+            "grievance_text": "Need update on my letter sent by speed post.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.3627,
+            "flagged_needs_review": false
+          }
+        ]
+      },
+      "tfidf_hybrid_logreg": {
+        "label": "Word+Char TF-IDF + Logistic Regression",
+        "macro_f1": 0.7833,
+        "weighted_f1": 0.7977,
+        "accuracy": 0.8093,
+        "mean_confidence": 0.4662,
+        "predicted_other_count": 17,
+        "routed_needs_human_review_count": 107,
+        "routed_needs_human_review_pct": 41.63,
+        "per_category": {
+          "Pension or payment query": {
+            "precision": 0.7708,
+            "recall": 0.9024,
+            "f1": 0.8315,
+            "support": 41
+          },
+          "Family pension or next-of-kin query": {
+            "precision": 0.9,
+            "recall": 0.973,
+            "f1": 0.9351,
+            "support": 37
+          },
+          "Healthcare or ECHS query": {
+            "precision": 0.8611,
+            "recall": 0.8611,
+            "f1": 0.8611,
+            "support": 36
+          },
+          "Records or documentation": {
+            "precision": 0.8,
+            "recall": 0.875,
+            "f1": 0.8358,
+            "support": 32
+          },
+          "Welfare or financial assistance": {
+            "precision": 0.8286,
+            "recall": 0.9667,
+            "f1": 0.8923,
+            "support": 30
+          },
+          "Employment, resettlement, or training": {
+            "precision": 0.7619,
+            "recall": 0.5333,
+            "f1": 0.6275,
+            "support": 30
+          },
+          "Grievance about an existing service request": {
+            "precision": 0.92,
+            "recall": 0.8846,
+            "f1": 0.902,
+            "support": 26
+          },
+          "Other or needs review": {
+            "precision": 0.4706,
+            "recall": 0.32,
+            "f1": 0.381,
+            "support": 25
+          }
+        },
+        "confusion_matrix": [
+          [
+            37,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            36,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            31,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            28,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            29,
+            0,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            1,
+            4,
+            2,
+            16,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            23,
+            2
+          ],
+          [
+            4,
+            0,
+            4,
+            2,
+            1,
+            4,
+            2,
+            8
+          ]
+        ],
+        "misclassified_examples": [
+          {
+            "case_id": "SYN-0009",
+            "scenario_group": "pen_03_life_cert_sync",
+            "grievance_text": "Submitted my annual Jeevan Pramaan life certificate in November, yet pension is still on hold.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.3054,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0021",
+            "scenario_group": "pen_06_commutation_recovery",
+            "grievance_text": "When will full pension restoration start? Deduction continues even after 15-year mark passed.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.2877,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0022",
+            "scenario_group": "pen_06_commutation_recovery",
+            "grievance_text": "Commutation recovery should have ended last August; extra deductions need refund.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.2851,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0037",
+            "scenario_group": "pen_11_const_allowance",
+            "grievance_text": "CAA allowance stopped after annual pension revision.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.3207,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0077",
+            "scenario_group": "fam_11_lifetime_arrears_lta",
+            "grievance_text": "Lifetime arrears of unpaid pension up to date of death have not been paid to widow.",
+            "true_category": "Family pension or next-of-kin query",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.3567,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0087",
+            "scenario_group": "hlt_03_reimbursement_claim",
+            "grievance_text": "Submitted emergency hospitalization medical reimbursement bills eight months ago; still no payment.",
+            "true_category": "Healthcare or ECHS query",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.2711,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0089",
+            "scenario_group": "hlt_03_reimbursement_claim",
+            "grievance_text": "Partial reimbursement approved for knee surgery, remaining pharmacy bills were cut unfairly.",
+            "true_category": "Healthcare or ECHS query",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.2259,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0096",
+            "scenario_group": "hlt_05_referral_bottleneck",
+            "grievance_text": "Referral for dialysis continuation requires repeated weekly visits by wheelchair-bound veteran.",
+            "true_category": "Healthcare or ECHS query",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.2509,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0109",
+            "scenario_group": "hlt_10_card_data_error",
+            "grievance_text": "My wife's photo and blood group are printed wrong on the new ECHS smart card.",
+            "true_category": "Healthcare or ECHS query",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.2755,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0114",
+            "scenario_group": "hlt_11_widow_echs_eligibility",
+            "grievance_text": "Need guidance to switch ECHS card from spouse dependent to primary family pensioner.",
+            "true_category": "Healthcare or ECHS query",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.2955,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0126",
+            "scenario_group": "rec_04_esm_id_card",
+            "grievance_text": "Applied at Zila Sainik Board for ESM identity card three months back; card not issued yet.",
+            "true_category": "Records or documentation",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.3558,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0139",
+            "scenario_group": "rec_08_zsb_transfer",
+            "grievance_text": "Sainik board online portal still shows my old district address and blocks state documentation.",
+            "true_category": "Records or documentation",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.2174,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0140",
+            "scenario_group": "rec_08_zsb_transfer",
+            "grievance_text": "Inter-state Sainik welfare registration transfer pending verification.",
+            "true_category": "Records or documentation",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.2365,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0145",
+            "scenario_group": "rec_10_rank_trade_attestation",
+            "grievance_text": "Need attested copy confirming military trade group classification for records.",
+            "true_category": "Records or documentation",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.3257,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0158",
+            "scenario_group": "wlf_03_penury_non_pensioner",
+            "grievance_text": "Non-pensioner veteran hardship stipend stopped after portal update.",
+            "true_category": "Welfare or financial assistance",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.2054,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0177",
+            "scenario_group": "emp_01_trade_equivalency",
+            "grievance_text": "Need civilian qualification equivalency certificate for my military vehicle mechanic trade to apply for PSU job.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.2931,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0178",
+            "scenario_group": "emp_01_trade_equivalency",
+            "grievance_text": "Recruiter rejected my army signals trade diploma; need official equivalency letter for civilian post.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.2917,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0179",
+            "scenario_group": "emp_01_trade_equivalency",
+            "grievance_text": "Applying for railway technician exam and need armed forces trade equivalency certificate.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.2905,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0180",
+            "scenario_group": "emp_01_trade_equivalency",
+            "grievance_text": "Electrical trade certificate from service not recognized by state recruitment board.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.588,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0184",
+            "scenario_group": "emp_02_dgr_resettlement_course",
+            "grievance_text": "Training stipend / seat confirmation for vocational reskilling batch is pending.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.2325,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0185",
+            "scenario_group": "emp_03_esm_quota_verification",
+            "grievance_text": "Bank exam interview panel questioned my ESM quota eligibility because I retired before 15 years.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.2906,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0187",
+            "scenario_group": "emp_03_esm_quota_verification",
+            "grievance_text": "Employer denied age relaxation benefit under ESM category despite valid discharge papers.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.2179,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0195",
+            "scenario_group": "emp_06_pay_fixation_reemployed",
+            "grievance_text": "Re-employed in a public sector bank as clerk, but prior military service pay fixation is not done.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.3776,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0196",
+            "scenario_group": "emp_06_pay_fixation_reemployed",
+            "grievance_text": "Civil employer has not counted my past armed forces service for pension/pay protection.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.313,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0197",
+            "scenario_group": "emp_06_pay_fixation_reemployed",
+            "grievance_text": "Pay fixation anomaly for ex-serviceman re-employed in central government office.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.2192,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0200",
+            "scenario_group": "emp_07_entrepreneurship_loan",
+            "grievance_text": "Need guidance on entrepreneurship subsidy for setting up dairy farm post retirement.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.214,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0201",
+            "scenario_group": "emp_08_skill_cert_it_driver",
+            "grievance_text": "Want to convert military heavy-vehicle driving license into civilian commercial transport permit.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.2241,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0205",
+            "scenario_group": "emp_09_campus_placement_family",
+            "grievance_text": "Dependent son of deceased soldier asking about compassionate appointment queue status.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.2587,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0206",
+            "scenario_group": "emp_09_campus_placement_family",
+            "grievance_text": "Resettlement training enrollment request for spouse of disabled veteran.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.3239,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0217",
+            "scenario_group": "req_03_wrong_department_pingpong",
+            "grievance_text": "Record office and bank keep blaming each other on my active grievance ID.",
+            "true_category": "Grievance about an existing service request",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.3904,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0223",
+            "scenario_group": "req_05_escalation_request",
+            "grievance_text": "Need urgent review of my long-pending complaint number stuck since last year.",
+            "true_category": "Grievance about an existing service request",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.2991,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0229",
+            "scenario_group": "req_07_helpline_behavior",
+            "grievance_text": "Helpdesk refused to give written receipt or token number for my follow-up visit.",
+            "true_category": "Grievance about an existing service request",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.2468,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0235",
+            "scenario_group": "oth_01_vague_short",
+            "grievance_text": "Everything is pending since long time, please do needful.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Grievance about an existing service request",
+            "confidence": 0.2693,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0238",
+            "scenario_group": "oth_02_non_veteran_civic",
+            "grievance_text": "Railway ticket refund from last month has not come to my credit card.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.2926,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0240",
+            "scenario_group": "oth_03_multi_domain_bundle",
+            "grievance_text": "I need pension correction, new ECHS card, daughter scholarship, and a security job all together.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.3755,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0241",
+            "scenario_group": "oth_03_multi_domain_bundle",
+            "grievance_text": "Lost my discharge book, hospital refused card, pension stopped, and old ticket closed too.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.3018,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0242",
+            "scenario_group": "oth_03_multi_domain_bundle",
+            "grievance_text": "Not sure which office handles ECHS card, education grant, and trade certificate together.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.3366,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0243",
+            "scenario_group": "oth_04_garbled_incomplete",
+            "grievance_text": "Forwarded message: see attached photo regarding status update.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Grievance about an existing service request",
+            "confidence": 0.2236,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0244",
+            "scenario_group": "oth_04_garbled_incomplete",
+            "grievance_text": "Ref letter dated 14th as discussed on phone yesterday thanks.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.2527,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0246",
+            "scenario_group": "oth_05_canteen_stock_or_club",
+            "grievance_text": "Local CSD canteen parking gate closes too early on Saturdays for senior citizens.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.1842,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0247",
+            "scenario_group": "oth_05_canteen_stock_or_club",
+            "grievance_text": "Veteran guest house room booking website is showing maintenance page.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.1771,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0249",
+            "scenario_group": "oth_06_legal_land_dispute",
+            "grievance_text": "Neighbor encroached on my agricultural farmland boundary in village while I was posted away.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.1618,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0250",
+            "scenario_group": "oth_06_legal_land_dispute",
+            "grievance_text": "Need police protection and revenue court date for ancestral property dispute.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.1805,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0251",
+            "scenario_group": "oth_06_legal_land_dispute",
+            "grievance_text": "Landlord is refusing to return house rent deposit after retirement move.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.2814,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0252",
+            "scenario_group": "oth_07_general_inquiry_no_domain",
+            "grievance_text": "I am newly retired and just want an overview of what veteran portals exist.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.2701,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0253",
+            "scenario_group": "oth_07_general_inquiry_no_domain",
+            "grievance_text": "Forgot my portal password and registered mobile OTP is not coming.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.1968,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0254",
+            "scenario_group": "oth_07_general_inquiry_no_domain",
+            "grievance_text": "Which office should I visit in my district for general veteran guidance?",
+            "true_category": "Other or needs review",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.1694,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0255",
+            "scenario_group": "oth_08_unclear_acronym_only",
+            "grievance_text": "Status of Form B and annexure 3 submission?",
+            "true_category": "Other or needs review",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.1844,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0257",
+            "scenario_group": "oth_08_unclear_acronym_only",
+            "grievance_text": "Need update on my letter sent by speed post.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.3969,
+            "flagged_needs_review": false
+          }
+        ]
+      },
+      "tfidf_linear_svc": {
+        "label": "Word+Char TF-IDF + Calibrated LinearSVC",
+        "macro_f1": 0.7634,
+        "weighted_f1": 0.7778,
+        "accuracy": 0.7899,
+        "mean_confidence": 0.6349,
+        "predicted_other_count": 15,
+        "routed_needs_human_review_count": 35,
+        "routed_needs_human_review_pct": 13.62,
+        "per_category": {
+          "Pension or payment query": {
+            "precision": 0.7556,
+            "recall": 0.8293,
+            "f1": 0.7907,
+            "support": 41
+          },
+          "Family pension or next-of-kin query": {
+            "precision": 0.8947,
+            "recall": 0.9189,
+            "f1": 0.9067,
+            "support": 37
+          },
+          "Healthcare or ECHS query": {
+            "precision": 0.8649,
+            "recall": 0.8889,
+            "f1": 0.8767,
+            "support": 36
+          },
+          "Records or documentation": {
+            "precision": 0.7714,
+            "recall": 0.8438,
+            "f1": 0.806,
+            "support": 32
+          },
+          "Welfare or financial assistance": {
+            "precision": 0.8235,
+            "recall": 0.9333,
+            "f1": 0.875,
+            "support": 30
+          },
+          "Employment, resettlement, or training": {
+            "precision": 0.7083,
+            "recall": 0.5667,
+            "f1": 0.6296,
+            "support": 30
+          },
+          "Grievance about an existing service request": {
+            "precision": 0.8276,
+            "recall": 0.9231,
+            "f1": 0.8727,
+            "support": 26
+          },
+          "Other or needs review": {
+            "precision": 0.4667,
+            "recall": 0.28,
+            "f1": 0.35,
+            "support": 25
+          }
+        },
+        "confusion_matrix": [
+          [
+            34,
+            3,
+            0,
+            1,
+            0,
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            34,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            32,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            27,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            28,
+            1,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            1,
+            3,
+            2,
+            17,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            24,
+            1
+          ],
+          [
+            3,
+            0,
+            2,
+            3,
+            1,
+            4,
+            5,
+            7
+          ]
+        ],
+        "misclassified_examples": [
+          {
+            "case_id": "SYN-0008",
+            "scenario_group": "pen_02_orop_arrears",
+            "grievance_text": "My OROP differnce amount is still due even though neighbor with same rank got theirs.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.3003,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0009",
+            "scenario_group": "pen_03_life_cert_sync",
+            "grievance_text": "Submitted my annual Jeevan Pramaan life certificate in November, yet pension is still on hold.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.4665,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0021",
+            "scenario_group": "pen_06_commutation_recovery",
+            "grievance_text": "When will full pension restoration start? Deduction continues even after 15-year mark passed.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.4273,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0022",
+            "scenario_group": "pen_06_commutation_recovery",
+            "grievance_text": "Commutation recovery should have ended last August; extra deductions need refund.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.6109,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0033",
+            "scenario_group": "pen_10_agif_or_final_settlement",
+            "grievance_text": "Retirement gratuity balance and final leave encashment credit have not arrived six months post release.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.2763,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0034",
+            "scenario_group": "pen_10_agif_or_final_settlement",
+            "grievance_text": "Final settlement of terminal pay dues after discharge is partially withheld without explanation.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.3202,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0037",
+            "scenario_group": "pen_11_const_allowance",
+            "grievance_text": "CAA allowance stopped after annual pension revision.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.4434,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0053",
+            "scenario_group": "fam_03_nok_endorsement",
+            "grievance_text": "Wife's date of birth is printed wrong in PPO family details section.",
+            "true_category": "Family pension or next-of-kin query",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.4146,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0077",
+            "scenario_group": "fam_11_lifetime_arrears_lta",
+            "grievance_text": "Lifetime arrears of unpaid pension up to date of death have not been paid to widow.",
+            "true_category": "Family pension or next-of-kin query",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.5085,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0078",
+            "scenario_group": "fam_11_lifetime_arrears_lta",
+            "grievance_text": "Submitted legal heir certificate for deceased father's unpaid pension balance.",
+            "true_category": "Family pension or next-of-kin query",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.4268,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0087",
+            "scenario_group": "hlt_03_reimbursement_claim",
+            "grievance_text": "Submitted emergency hospitalization medical reimbursement bills eight months ago; still no payment.",
+            "true_category": "Healthcare or ECHS query",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.4077,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0089",
+            "scenario_group": "hlt_03_reimbursement_claim",
+            "grievance_text": "Partial reimbursement approved for knee surgery, remaining pharmacy bills were cut unfairly.",
+            "true_category": "Healthcare or ECHS query",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.4294,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0096",
+            "scenario_group": "hlt_05_referral_bottleneck",
+            "grievance_text": "Referral for dialysis continuation requires repeated weekly visits by wheelchair-bound veteran.",
+            "true_category": "Healthcare or ECHS query",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.5092,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0114",
+            "scenario_group": "hlt_11_widow_echs_eligibility",
+            "grievance_text": "Need guidance to switch ECHS card from spouse dependent to primary family pensioner.",
+            "true_category": "Healthcare or ECHS query",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.3738,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0126",
+            "scenario_group": "rec_04_esm_id_card",
+            "grievance_text": "Applied at Zila Sainik Board for ESM identity card three months back; card not issued yet.",
+            "true_category": "Records or documentation",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.6342,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0127",
+            "scenario_group": "rec_04_esm_id_card",
+            "grievance_text": "Widow identity card renewal at RSB is pending biometric verification.",
+            "true_category": "Records or documentation",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.3197,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0139",
+            "scenario_group": "rec_08_zsb_transfer",
+            "grievance_text": "Sainik board online portal still shows my old district address and blocks state documentation.",
+            "true_category": "Records or documentation",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.3476,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0140",
+            "scenario_group": "rec_08_zsb_transfer",
+            "grievance_text": "Inter-state Sainik welfare registration transfer pending verification.",
+            "true_category": "Records or documentation",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.4522,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0145",
+            "scenario_group": "rec_10_rank_trade_attestation",
+            "grievance_text": "Need attested copy confirming military trade group classification for records.",
+            "true_category": "Records or documentation",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.5244,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0158",
+            "scenario_group": "wlf_03_penury_non_pensioner",
+            "grievance_text": "Non-pensioner veteran hardship stipend stopped after portal update.",
+            "true_category": "Welfare or financial assistance",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.3328,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0171",
+            "scenario_group": "wlf_08_hostel_subsidy",
+            "grievance_text": "Hostel subsidy for veteran's child studying in Sainik hostel is pending since last term.",
+            "true_category": "Welfare or financial assistance",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.3129,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0177",
+            "scenario_group": "emp_01_trade_equivalency",
+            "grievance_text": "Need civilian qualification equivalency certificate for my military vehicle mechanic trade to apply for PSU job.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.3817,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0178",
+            "scenario_group": "emp_01_trade_equivalency",
+            "grievance_text": "Recruiter rejected my army signals trade diploma; need official equivalency letter for civilian post.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.4409,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0179",
+            "scenario_group": "emp_01_trade_equivalency",
+            "grievance_text": "Applying for railway technician exam and need armed forces trade equivalency certificate.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.4128,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0180",
+            "scenario_group": "emp_01_trade_equivalency",
+            "grievance_text": "Electrical trade certificate from service not recognized by state recruitment board.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.7674,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0184",
+            "scenario_group": "emp_02_dgr_resettlement_course",
+            "grievance_text": "Training stipend / seat confirmation for vocational reskilling batch is pending.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.4367,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0185",
+            "scenario_group": "emp_03_esm_quota_verification",
+            "grievance_text": "Bank exam interview panel questioned my ESM quota eligibility because I retired before 15 years.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.5185,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0187",
+            "scenario_group": "emp_03_esm_quota_verification",
+            "grievance_text": "Employer denied age relaxation benefit under ESM category despite valid discharge papers.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.403,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0195",
+            "scenario_group": "emp_06_pay_fixation_reemployed",
+            "grievance_text": "Re-employed in a public sector bank as clerk, but prior military service pay fixation is not done.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.5992,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0196",
+            "scenario_group": "emp_06_pay_fixation_reemployed",
+            "grievance_text": "Civil employer has not counted my past armed forces service for pension/pay protection.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.5133,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0200",
+            "scenario_group": "emp_07_entrepreneurship_loan",
+            "grievance_text": "Need guidance on entrepreneurship subsidy for setting up dairy farm post retirement.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.397,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0201",
+            "scenario_group": "emp_08_skill_cert_it_driver",
+            "grievance_text": "Want to convert military heavy-vehicle driving license into civilian commercial transport permit.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.4577,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0205",
+            "scenario_group": "emp_09_campus_placement_family",
+            "grievance_text": "Dependent son of deceased soldier asking about compassionate appointment queue status.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.4566,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0206",
+            "scenario_group": "emp_09_campus_placement_family",
+            "grievance_text": "Resettlement training enrollment request for spouse of disabled veteran.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.5781,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0217",
+            "scenario_group": "req_03_wrong_department_pingpong",
+            "grievance_text": "Record office and bank keep blaming each other on my active grievance ID.",
+            "true_category": "Grievance about an existing service request",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.5086,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0223",
+            "scenario_group": "req_05_escalation_request",
+            "grievance_text": "Need urgent review of my long-pending complaint number stuck since last year.",
+            "true_category": "Grievance about an existing service request",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.4295,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0233",
+            "scenario_group": "oth_01_vague_short",
+            "grievance_text": "Please help urgent matter call me back.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Grievance about an existing service request",
+            "confidence": 0.373,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0235",
+            "scenario_group": "oth_01_vague_short",
+            "grievance_text": "Everything is pending since long time, please do needful.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Grievance about an existing service request",
+            "confidence": 0.5644,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0236",
+            "scenario_group": "oth_01_vague_short",
+            "grievance_text": "Urgent problem need support today.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Grievance about an existing service request",
+            "confidence": 0.3323,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0238",
+            "scenario_group": "oth_02_non_veteran_civic",
+            "grievance_text": "Railway ticket refund from last month has not come to my credit card.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.4815,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0240",
+            "scenario_group": "oth_03_multi_domain_bundle",
+            "grievance_text": "I need pension correction, new ECHS card, daughter scholarship, and a security job all together.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.5447,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0241",
+            "scenario_group": "oth_03_multi_domain_bundle",
+            "grievance_text": "Lost my discharge book, hospital refused card, pension stopped, and old ticket closed too.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.4612,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0242",
+            "scenario_group": "oth_03_multi_domain_bundle",
+            "grievance_text": "Not sure which office handles ECHS card, education grant, and trade certificate together.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.4768,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0243",
+            "scenario_group": "oth_04_garbled_incomplete",
+            "grievance_text": "Forwarded message: see attached photo regarding status update.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Grievance about an existing service request",
+            "confidence": 0.4586,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0244",
+            "scenario_group": "oth_04_garbled_incomplete",
+            "grievance_text": "Ref letter dated 14th as discussed on phone yesterday thanks.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.5533,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0246",
+            "scenario_group": "oth_05_canteen_stock_or_club",
+            "grievance_text": "Local CSD canteen parking gate closes too early on Saturdays for senior citizens.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.3136,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0247",
+            "scenario_group": "oth_05_canteen_stock_or_club",
+            "grievance_text": "Veteran guest house room booking website is showing maintenance page.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.2825,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0250",
+            "scenario_group": "oth_06_legal_land_dispute",
+            "grievance_text": "Need police protection and revenue court date for ancestral property dispute.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.2923,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0251",
+            "scenario_group": "oth_06_legal_land_dispute",
+            "grievance_text": "Landlord is refusing to return house rent deposit after retirement move.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.4525,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0252",
+            "scenario_group": "oth_07_general_inquiry_no_domain",
+            "grievance_text": "I am newly retired and just want an overview of what veteran portals exist.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.4791,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0253",
+            "scenario_group": "oth_07_general_inquiry_no_domain",
+            "grievance_text": "Forgot my portal password and registered mobile OTP is not coming.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.2612,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0254",
+            "scenario_group": "oth_07_general_inquiry_no_domain",
+            "grievance_text": "Which office should I visit in my district for general veteran guidance?",
+            "true_category": "Other or needs review",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.2247,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0255",
+            "scenario_group": "oth_08_unclear_acronym_only",
+            "grievance_text": "Status of Form B and annexure 3 submission?",
+            "true_category": "Other or needs review",
+            "predicted_category": "Grievance about an existing service request",
+            "confidence": 0.4068,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0257",
+            "scenario_group": "oth_08_unclear_acronym_only",
+            "grievance_text": "Need update on my letter sent by speed post.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.7351,
+            "flagged_needs_review": false
+          }
+        ]
+      },
+      "lsa_dense_logreg": {
+        "label": "Dense LSA (TruncatedSVD) + Logistic Regression",
+        "macro_f1": 0.7527,
+        "weighted_f1": 0.7708,
+        "accuracy": 0.7899,
+        "mean_confidence": 0.6665,
+        "predicted_other_count": 12,
+        "routed_needs_human_review_count": 43,
+        "routed_needs_human_review_pct": 16.73,
+        "per_category": {
+          "Pension or payment query": {
+            "precision": 0.8205,
+            "recall": 0.7805,
+            "f1": 0.8,
+            "support": 41
+          },
+          "Family pension or next-of-kin query": {
+            "precision": 0.8222,
+            "recall": 1.0,
+            "f1": 0.9024,
+            "support": 37
+          },
+          "Healthcare or ECHS query": {
+            "precision": 0.9143,
+            "recall": 0.8889,
+            "f1": 0.9014,
+            "support": 36
+          },
+          "Records or documentation": {
+            "precision": 0.7568,
+            "recall": 0.875,
+            "f1": 0.8116,
+            "support": 32
+          },
+          "Welfare or financial assistance": {
+            "precision": 0.8056,
+            "recall": 0.9667,
+            "f1": 0.8788,
+            "support": 30
+          },
+          "Employment, resettlement, or training": {
+            "precision": 0.7273,
+            "recall": 0.5333,
+            "f1": 0.6154,
+            "support": 30
+          },
+          "Grievance about an existing service request": {
+            "precision": 0.7742,
+            "recall": 0.9231,
+            "f1": 0.8421,
+            "support": 26
+          },
+          "Other or needs review": {
+            "precision": 0.4167,
+            "recall": 0.2,
+            "f1": 0.2703,
+            "support": 25
+          }
+        },
+        "confusion_matrix": [
+          [
+            32,
+            5,
+            0,
+            2,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            37,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            32,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            28,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            29,
+            0,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            1,
+            4,
+            3,
+            16,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            24,
+            1
+          ],
+          [
+            2,
+            1,
+            2,
+            2,
+            2,
+            5,
+            6,
+            5
+          ]
+        ],
+        "misclassified_examples": [
+          {
+            "case_id": "SYN-0006",
+            "scenario_group": "pen_02_orop_arrears",
+            "grievance_text": "OROP table arrears calculation looks short compared to peers of the same rank and qualifying service.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.2964,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0007",
+            "scenario_group": "pen_02_orop_arrears",
+            "grievance_text": "Waiting for revised OROP arrear payment after circular update; nothing credited yet.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.23,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0008",
+            "scenario_group": "pen_02_orop_arrears",
+            "grievance_text": "My OROP differnce amount is still due even though neighbor with same rank got theirs.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Grievance about an existing service request",
+            "confidence": 0.2811,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0009",
+            "scenario_group": "pen_03_life_cert_sync",
+            "grievance_text": "Submitted my annual Jeevan Pramaan life certificate in November, yet pension is still on hold.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.5539,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0021",
+            "scenario_group": "pen_06_commutation_recovery",
+            "grievance_text": "When will full pension restoration start? Deduction continues even after 15-year mark passed.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.6964,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0022",
+            "scenario_group": "pen_06_commutation_recovery",
+            "grievance_text": "Commutation recovery should have ended last August; extra deductions need refund.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.576,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0032",
+            "scenario_group": "pen_09_bank_account_change",
+            "grievance_text": "IFSC code changed after bank merger and now pension transfer failed.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.492,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0034",
+            "scenario_group": "pen_10_agif_or_final_settlement",
+            "grievance_text": "Final settlement of terminal pay dues after discharge is partially withheld without explanation.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.3875,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0037",
+            "scenario_group": "pen_11_const_allowance",
+            "grievance_text": "CAA allowance stopped after annual pension revision.",
+            "true_category": "Pension or payment query",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.5543,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0087",
+            "scenario_group": "hlt_03_reimbursement_claim",
+            "grievance_text": "Submitted emergency hospitalization medical reimbursement bills eight months ago; still no payment.",
+            "true_category": "Healthcare or ECHS query",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.3474,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0096",
+            "scenario_group": "hlt_05_referral_bottleneck",
+            "grievance_text": "Referral for dialysis continuation requires repeated weekly visits by wheelchair-bound veteran.",
+            "true_category": "Healthcare or ECHS query",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.4886,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0109",
+            "scenario_group": "hlt_10_card_data_error",
+            "grievance_text": "My wife's photo and blood group are printed wrong on the new ECHS smart card.",
+            "true_category": "Healthcare or ECHS query",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.4448,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0114",
+            "scenario_group": "hlt_11_widow_echs_eligibility",
+            "grievance_text": "Need guidance to switch ECHS card from spouse dependent to primary family pensioner.",
+            "true_category": "Healthcare or ECHS query",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.4564,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0123",
+            "scenario_group": "rec_03_part_ii_order",
+            "grievance_text": "Marriage Part II order was published before retirement but copy is missing from dossier.",
+            "true_category": "Records or documentation",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.2548,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0126",
+            "scenario_group": "rec_04_esm_id_card",
+            "grievance_text": "Applied at Zila Sainik Board for ESM identity card three months back; card not issued yet.",
+            "true_category": "Records or documentation",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.5364,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0139",
+            "scenario_group": "rec_08_zsb_transfer",
+            "grievance_text": "Sainik board online portal still shows my old district address and blocks state documentation.",
+            "true_category": "Records or documentation",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.2302,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0145",
+            "scenario_group": "rec_10_rank_trade_attestation",
+            "grievance_text": "Need attested copy confirming military trade group classification for records.",
+            "true_category": "Records or documentation",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.445,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0158",
+            "scenario_group": "wlf_03_penury_non_pensioner",
+            "grievance_text": "Non-pensioner veteran hardship stipend stopped after portal update.",
+            "true_category": "Welfare or financial assistance",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.2346,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0177",
+            "scenario_group": "emp_01_trade_equivalency",
+            "grievance_text": "Need civilian qualification equivalency certificate for my military vehicle mechanic trade to apply for PSU job.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.4332,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0178",
+            "scenario_group": "emp_01_trade_equivalency",
+            "grievance_text": "Recruiter rejected my army signals trade diploma; need official equivalency letter for civilian post.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.3742,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0179",
+            "scenario_group": "emp_01_trade_equivalency",
+            "grievance_text": "Applying for railway technician exam and need armed forces trade equivalency certificate.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.5176,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0180",
+            "scenario_group": "emp_01_trade_equivalency",
+            "grievance_text": "Electrical trade certificate from service not recognized by state recruitment board.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.9175,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0184",
+            "scenario_group": "emp_02_dgr_resettlement_course",
+            "grievance_text": "Training stipend / seat confirmation for vocational reskilling batch is pending.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.3719,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0185",
+            "scenario_group": "emp_03_esm_quota_verification",
+            "grievance_text": "Bank exam interview panel questioned my ESM quota eligibility because I retired before 15 years.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.577,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0187",
+            "scenario_group": "emp_03_esm_quota_verification",
+            "grievance_text": "Employer denied age relaxation benefit under ESM category despite valid discharge papers.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.4142,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0195",
+            "scenario_group": "emp_06_pay_fixation_reemployed",
+            "grievance_text": "Re-employed in a public sector bank as clerk, but prior military service pay fixation is not done.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.5887,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0196",
+            "scenario_group": "emp_06_pay_fixation_reemployed",
+            "grievance_text": "Civil employer has not counted my past armed forces service for pension/pay protection.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.4875,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0197",
+            "scenario_group": "emp_06_pay_fixation_reemployed",
+            "grievance_text": "Pay fixation anomaly for ex-serviceman re-employed in central government office.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.3675,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0198",
+            "scenario_group": "emp_07_entrepreneurship_loan",
+            "grievance_text": "Applied under veteran self-employment loan scheme to start small transport business; bank wants sponsorship.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.5304,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0200",
+            "scenario_group": "emp_07_entrepreneurship_loan",
+            "grievance_text": "Need guidance on entrepreneurship subsidy for setting up dairy farm post retirement.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.3833,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0205",
+            "scenario_group": "emp_09_campus_placement_family",
+            "grievance_text": "Dependent son of deceased soldier asking about compassionate appointment queue status.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.3752,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0206",
+            "scenario_group": "emp_09_campus_placement_family",
+            "grievance_text": "Resettlement training enrollment request for spouse of disabled veteran.",
+            "true_category": "Employment, resettlement, or training",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.5808,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0217",
+            "scenario_group": "req_03_wrong_department_pingpong",
+            "grievance_text": "Record office and bank keep blaming each other on my active grievance ID.",
+            "true_category": "Grievance about an existing service request",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.49,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0223",
+            "scenario_group": "req_05_escalation_request",
+            "grievance_text": "Need urgent review of my long-pending complaint number stuck since last year.",
+            "true_category": "Grievance about an existing service request",
+            "predicted_category": "Other or needs review",
+            "confidence": 0.5445,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0233",
+            "scenario_group": "oth_01_vague_short",
+            "grievance_text": "Please help urgent matter call me back.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Grievance about an existing service request",
+            "confidence": 0.2967,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0235",
+            "scenario_group": "oth_01_vague_short",
+            "grievance_text": "Everything is pending since long time, please do needful.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Grievance about an existing service request",
+            "confidence": 0.4711,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0236",
+            "scenario_group": "oth_01_vague_short",
+            "grievance_text": "Urgent problem need support today.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Grievance about an existing service request",
+            "confidence": 0.2398,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0238",
+            "scenario_group": "oth_02_non_veteran_civic",
+            "grievance_text": "Railway ticket refund from last month has not come to my credit card.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.4906,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0240",
+            "scenario_group": "oth_03_multi_domain_bundle",
+            "grievance_text": "I need pension correction, new ECHS card, daughter scholarship, and a security job all together.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.5826,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0241",
+            "scenario_group": "oth_03_multi_domain_bundle",
+            "grievance_text": "Lost my discharge book, hospital refused card, pension stopped, and old ticket closed too.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.4038,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0242",
+            "scenario_group": "oth_03_multi_domain_bundle",
+            "grievance_text": "Not sure which office handles ECHS card, education grant, and trade certificate together.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Healthcare or ECHS query",
+            "confidence": 0.4821,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0243",
+            "scenario_group": "oth_04_garbled_incomplete",
+            "grievance_text": "Forwarded message: see attached photo regarding status update.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Grievance about an existing service request",
+            "confidence": 0.4229,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0244",
+            "scenario_group": "oth_04_garbled_incomplete",
+            "grievance_text": "Ref letter dated 14th as discussed on phone yesterday thanks.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.3547,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0245",
+            "scenario_group": "oth_04_garbled_incomplete",
+            "grievance_text": "Pls chk docmnts ok??",
+            "true_category": "Other or needs review",
+            "predicted_category": "Grievance about an existing service request",
+            "confidence": 0.2799,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0246",
+            "scenario_group": "oth_05_canteen_stock_or_club",
+            "grievance_text": "Local CSD canteen parking gate closes too early on Saturdays for senior citizens.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Records or documentation",
+            "confidence": 0.2821,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0247",
+            "scenario_group": "oth_05_canteen_stock_or_club",
+            "grievance_text": "Veteran guest house room booking website is showing maintenance page.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.2778,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0249",
+            "scenario_group": "oth_06_legal_land_dispute",
+            "grievance_text": "Neighbor encroached on my agricultural farmland boundary in village while I was posted away.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Family pension or next-of-kin query",
+            "confidence": 0.2712,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0250",
+            "scenario_group": "oth_06_legal_land_dispute",
+            "grievance_text": "Need police protection and revenue court date for ancestral property dispute.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.2302,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0251",
+            "scenario_group": "oth_06_legal_land_dispute",
+            "grievance_text": "Landlord is refusing to return house rent deposit after retirement move.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Pension or payment query",
+            "confidence": 0.4086,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0252",
+            "scenario_group": "oth_07_general_inquiry_no_domain",
+            "grievance_text": "I am newly retired and just want an overview of what veteran portals exist.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.3933,
+            "flagged_needs_review": false
+          },
+          {
+            "case_id": "SYN-0253",
+            "scenario_group": "oth_07_general_inquiry_no_domain",
+            "grievance_text": "Forgot my portal password and registered mobile OTP is not coming.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.2915,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0254",
+            "scenario_group": "oth_07_general_inquiry_no_domain",
+            "grievance_text": "Which office should I visit in my district for general veteran guidance?",
+            "true_category": "Other or needs review",
+            "predicted_category": "Welfare or financial assistance",
+            "confidence": 0.2814,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0255",
+            "scenario_group": "oth_08_unclear_acronym_only",
+            "grievance_text": "Status of Form B and annexure 3 submission?",
+            "true_category": "Other or needs review",
+            "predicted_category": "Grievance about an existing service request",
+            "confidence": 0.3162,
+            "flagged_needs_review": true
+          },
+          {
+            "case_id": "SYN-0257",
+            "scenario_group": "oth_08_unclear_acronym_only",
+            "grievance_text": "Need update on my letter sent by speed post.",
+            "true_category": "Other or needs review",
+            "predicted_category": "Employment, resettlement, or training",
+            "confidence": 0.678,
+            "flagged_needs_review": false
+          }
+        ]
+      }
+    }
+  },
+  "retrieval": {
+    "n_splits": 5,
+    "relevance_definition": "Category-consistency check: retrieved resolved training case shares the query's true category (scenario group held out).",
+    "methods": {
+      "tfidf": {
+        "label": "Word+Char TF-IDF Cosine Similarity",
+        "recall_at_1": 0.5603,
+        "recall_at_3": 0.8093,
+        "mrr_at_3": 0.6764,
+        "mrr_at_10": 0.7021,
+        "per_category_recall_at_3": {
+          "Pension or payment query": 0.8049,
+          "Family pension or next-of-kin query": 0.973,
+          "Healthcare or ECHS query": 0.8056,
+          "Records or documentation": 0.9375,
+          "Welfare or financial assistance": 0.9,
+          "Employment, resettlement, or training": 0.7667,
+          "Grievance about an existing service request": 0.8846,
+          "Other or needs review": 0.28
+        }
+      },
+      "lsa_dense": {
+        "label": "Dense LSA (TruncatedSVD) Cosine Similarity",
+        "recall_at_1": 0.6031,
+        "recall_at_3": 0.8093,
+        "mrr_at_3": 0.6984,
+        "mrr_at_10": 0.7227,
+        "per_category_recall_at_3": {
+          "Pension or payment query": 0.8049,
+          "Family pension or next-of-kin query": 0.973,
+          "Healthcare or ECHS query": 0.8056,
+          "Records or documentation": 0.9375,
+          "Welfare or financial assistance": 0.9333,
+          "Employment, resettlement, or training": 0.6667,
+          "Grievance about an existing service request": 0.9615,
+          "Other or needs review": 0.28
+        }
+      }
+    },
+    "human_labeled_benchmark": {
+      "total_queries": 12,
+      "relevance_definition": "Human-labeled sub-issue relevance on 12 unseen synthetic queries (grade 2 = exact sub-issue match, grade 1 = closely related fallback, grade 0 = irrelevant).",
+      "methods": {
+        "tfidf": {
+          "label": "Word+Char TF-IDF Cosine Similarity",
+          "recall_at_3": 1.0,
+          "strict_subissue_recall_at_3": 1.0,
+          "precision_at_3": 0.6667,
+          "mrr_at_3": 0.9583,
+          "ndcg_at_3": 0.7072,
+          "per_query": [
+            {
+              "query_id": "RET-01",
+              "sub_issue": "Life certificate sync hold",
+              "top_3_case_ids": [
+                "SYN-0011",
+                "SYN-0064",
+                "SYN-0001"
+              ],
+              "top_3_grades": [
+                2,
+                0,
+                1
+              ],
+              "top_3_scores": [
+                0.3343,
+                0.3106,
+                0.2985
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 0.5475
+            },
+            {
+              "query_id": "RET-02",
+              "sub_issue": "OROP revision arrears",
+              "top_3_case_ids": [
+                "SYN-0005",
+                "SYN-0035",
+                "SYN-0074"
+              ],
+              "top_3_grades": [
+                2,
+                0,
+                0
+              ],
+              "top_3_scores": [
+                0.2496,
+                0.186,
+                0.1739
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 0.4693
+            },
+            {
+              "query_id": "RET-03",
+              "sub_issue": "Delayed widow family pension payment",
+              "top_3_case_ids": [
+                "SYN-0045",
+                "SYN-0070",
+                "SYN-0074"
+              ],
+              "top_3_grades": [
+                2,
+                0,
+                0
+              ],
+              "top_3_scores": [
+                0.236,
+                0.2203,
+                0.209
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 0.4693
+            },
+            {
+              "query_id": "RET-04",
+              "sub_issue": "Spouse/NOK PPO endorsement",
+              "top_3_case_ids": [
+                "SYN-0015",
+                "SYN-0052",
+                "SYN-0042"
+              ],
+              "top_3_grades": [
+                0,
+                2,
+                0
+              ],
+              "top_3_scores": [
+                0.2723,
+                0.2577,
+                0.2506
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 0.2961
+            },
+            {
+              "query_id": "RET-05",
+              "sub_issue": "Cashless admission refusal",
+              "top_3_case_ids": [
+                "SYN-0083",
+                "SYN-0113",
+                "SYN-0251"
+              ],
+              "top_3_grades": [
+                2,
+                0,
+                0
+              ],
+              "top_3_scores": [
+                0.4144,
+                0.127,
+                0.1128
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 0.4693
+            },
+            {
+              "query_id": "RET-06",
+              "sub_issue": "Medical reimbursement delay",
+              "top_3_case_ids": [
+                "SYN-0087",
+                "SYN-0090",
+                "SYN-0088"
+              ],
+              "top_3_grades": [
+                2,
+                2,
+                2
+              ],
+              "top_3_scores": [
+                0.4049,
+                0.3283,
+                0.2692
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 1.0
+            },
+            {
+              "query_id": "RET-07",
+              "sub_issue": "Dependent ECHS card block",
+              "top_3_case_ids": [
+                "SYN-0097",
+                "SYN-0098",
+                "SYN-0080"
+              ],
+              "top_3_grades": [
+                2,
+                2,
+                0
+              ],
+              "top_3_scores": [
+                0.5374,
+                0.3652,
+                0.2573
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 0.7654
+            },
+            {
+              "query_id": "RET-08",
+              "sub_issue": "Duplicate discharge book",
+              "top_3_case_ids": [
+                "SYN-0117",
+                "SYN-0115",
+                "SYN-0116"
+              ],
+              "top_3_grades": [
+                2,
+                2,
+                2
+              ],
+              "top_3_scores": [
+                0.4185,
+                0.3363,
+                0.3048
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 1.0
+            },
+            {
+              "query_id": "RET-09",
+              "sub_issue": "Part II order extract",
+              "top_3_case_ids": [
+                "SYN-0124",
+                "SYN-0123",
+                "SYN-0122"
+              ],
+              "top_3_grades": [
+                2,
+                2,
+                2
+              ],
+              "top_3_scores": [
+                0.6394,
+                0.3714,
+                0.2092
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 1.0
+            },
+            {
+              "query_id": "RET-10",
+              "sub_issue": "Daughter marriage welfare grant",
+              "top_3_case_ids": [
+                "SYN-0153",
+                "SYN-0152",
+                "SYN-0126"
+              ],
+              "top_3_grades": [
+                2,
+                2,
+                0
+              ],
+              "top_3_scores": [
+                0.3625,
+                0.3481,
+                0.2639
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 0.7654
+            },
+            {
+              "query_id": "RET-11",
+              "sub_issue": "Trade equivalency certificate",
+              "top_3_case_ids": [
+                "SYN-0178",
+                "SYN-0177",
+                "SYN-0179"
+              ],
+              "top_3_grades": [
+                2,
+                2,
+                2
+              ],
+              "top_3_scores": [
+                0.3206,
+                0.2598,
+                0.2273
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 1.0
+            },
+            {
+              "query_id": "RET-12",
+              "sub_issue": "Ticket closed without action",
+              "top_3_case_ids": [
+                "SYN-0207",
+                "SYN-0231",
+                "SYN-0208"
+              ],
+              "top_3_grades": [
+                2,
+                0,
+                2
+              ],
+              "top_3_scores": [
+                0.4394,
+                0.265,
+                0.225
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 0.7039
+            }
+          ]
+        },
+        "lsa_dense": {
+          "label": "Dense LSA (TruncatedSVD) Cosine Similarity",
+          "recall_at_3": 1.0,
+          "strict_subissue_recall_at_3": 1.0,
+          "precision_at_3": 0.6389,
+          "mrr_at_3": 0.9583,
+          "ndcg_at_3": 0.6944,
+          "per_query": [
+            {
+              "query_id": "RET-01",
+              "sub_issue": "Life certificate sync hold",
+              "top_3_case_ids": [
+                "SYN-0011",
+                "SYN-0001",
+                "SYN-0064"
+              ],
+              "top_3_grades": [
+                2,
+                1,
+                0
+              ],
+              "top_3_scores": [
+                0.6275,
+                0.5312,
+                0.4744
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 0.568
+            },
+            {
+              "query_id": "RET-02",
+              "sub_issue": "OROP revision arrears",
+              "top_3_case_ids": [
+                "SYN-0005",
+                "SYN-0075",
+                "SYN-0074"
+              ],
+              "top_3_grades": [
+                2,
+                0,
+                0
+              ],
+              "top_3_scores": [
+                0.7032,
+                0.5329,
+                0.4687
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 0.4693
+            },
+            {
+              "query_id": "RET-03",
+              "sub_issue": "Delayed widow family pension payment",
+              "top_3_case_ids": [
+                "SYN-0045",
+                "SYN-0070",
+                "SYN-0058"
+              ],
+              "top_3_grades": [
+                2,
+                0,
+                0
+              ],
+              "top_3_scores": [
+                0.5327,
+                0.4662,
+                0.4391
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 0.4693
+            },
+            {
+              "query_id": "RET-04",
+              "sub_issue": "Spouse/NOK PPO endorsement",
+              "top_3_case_ids": [
+                "SYN-0042",
+                "SYN-0051",
+                "SYN-0015"
+              ],
+              "top_3_grades": [
+                0,
+                2,
+                0
+              ],
+              "top_3_scores": [
+                0.6,
+                0.5864,
+                0.5721
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 0.2961
+            },
+            {
+              "query_id": "RET-05",
+              "sub_issue": "Cashless admission refusal",
+              "top_3_case_ids": [
+                "SYN-0083",
+                "SYN-0088",
+                "SYN-0187"
+              ],
+              "top_3_grades": [
+                2,
+                0,
+                0
+              ],
+              "top_3_scores": [
+                0.8675,
+                0.4523,
+                0.4011
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 0.4693
+            },
+            {
+              "query_id": "RET-06",
+              "sub_issue": "Medical reimbursement delay",
+              "top_3_case_ids": [
+                "SYN-0087",
+                "SYN-0090",
+                "SYN-0088"
+              ],
+              "top_3_grades": [
+                2,
+                2,
+                2
+              ],
+              "top_3_scores": [
+                0.7175,
+                0.6837,
+                0.4501
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 1.0
+            },
+            {
+              "query_id": "RET-07",
+              "sub_issue": "Dependent ECHS card block",
+              "top_3_case_ids": [
+                "SYN-0097",
+                "SYN-0098",
+                "SYN-0080"
+              ],
+              "top_3_grades": [
+                2,
+                2,
+                0
+              ],
+              "top_3_scores": [
+                0.7973,
+                0.675,
+                0.539
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 0.7654
+            },
+            {
+              "query_id": "RET-08",
+              "sub_issue": "Duplicate discharge book",
+              "top_3_case_ids": [
+                "SYN-0117",
+                "SYN-0115",
+                "SYN-0141"
+              ],
+              "top_3_grades": [
+                2,
+                2,
+                0
+              ],
+              "top_3_scores": [
+                0.8618,
+                0.7645,
+                0.5641
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 0.7654
+            },
+            {
+              "query_id": "RET-09",
+              "sub_issue": "Part II order extract",
+              "top_3_case_ids": [
+                "SYN-0124",
+                "SYN-0123",
+                "SYN-0122"
+              ],
+              "top_3_grades": [
+                2,
+                2,
+                2
+              ],
+              "top_3_scores": [
+                0.9092,
+                0.6262,
+                0.4329
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 1.0
+            },
+            {
+              "query_id": "RET-10",
+              "sub_issue": "Daughter marriage welfare grant",
+              "top_3_case_ids": [
+                "SYN-0152",
+                "SYN-0153",
+                "SYN-0174"
+              ],
+              "top_3_grades": [
+                2,
+                2,
+                0
+              ],
+              "top_3_scores": [
+                0.5971,
+                0.5618,
+                0.5126
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 0.7654
+            },
+            {
+              "query_id": "RET-11",
+              "sub_issue": "Trade equivalency certificate",
+              "top_3_case_ids": [
+                "SYN-0178",
+                "SYN-0177",
+                "SYN-0179"
+              ],
+              "top_3_grades": [
+                2,
+                2,
+                2
+              ],
+              "top_3_scores": [
+                0.7157,
+                0.6558,
+                0.6476
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 1.0
+            },
+            {
+              "query_id": "RET-12",
+              "sub_issue": "Ticket closed without action",
+              "top_3_case_ids": [
+                "SYN-0207",
+                "SYN-0208",
+                "SYN-0231"
+              ],
+              "top_3_grades": [
+                2,
+                2,
+                0
+              ],
+              "top_3_scores": [
+                0.762,
+                0.5188,
+                0.5188
+              ],
+              "strict_hit": true,
+              "ndcg_at_3": 0.7654
+            }
+          ]
+        }
+      }
+    }
+  }
+}

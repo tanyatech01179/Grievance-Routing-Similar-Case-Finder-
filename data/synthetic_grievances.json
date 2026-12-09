@@ -1,0 +1,2576 @@
+{
+  "notice": "ALL RECORDS ARE 100% SYNTHETIC PORTFOLIO-DEMO DATA. No real veterans, personal details, or official agency cases.",
+  "total_cases": 257,
+  "cases": [
+    {
+      "case_id": "SYN-0001",
+      "grievance_text": "My monthly service pension has not been credited to my bank account for the last two months.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Verified CPPC disbursement batch hold; routed to bank-portal reconciliation checklist.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_01_monthly_delay"
+    },
+    {
+      "case_id": "SYN-0002",
+      "grievance_text": "No pension payment recieved since October. Bank says nothing came from pension cell.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Verified CPPC disbursement batch hold; routed to bank-portal reconciliation checklist.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_01_monthly_delay"
+    },
+    {
+      "case_id": "SYN-0003",
+      "grievance_text": "Retired sepoy here, regular monthly penshion stopped suddenly without any notice or SMS.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Verified CPPC disbursement batch hold; routed to bank-portal reconciliation checklist.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_01_monthly_delay"
+    },
+    {
+      "case_id": "SYN-0004",
+      "grievance_text": "Monthly retirement pay for last quarter is still missing from my passbook.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Verified CPPC disbursement batch hold; routed to bank-portal reconciliation checklist.",
+      "status": "pending_demo",
+      "is_synthetic": true,
+      "scenario_group": "pen_01_monthly_delay"
+    },
+    {
+      "case_id": "SYN-0005",
+      "grievance_text": "Only the first installment of OROP revision arrears arrived; remaining balance has not been paid.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Checked OROP revision installment schedule; flagged installment balance for ledger review.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_02_orop_arrears"
+    },
+    {
+      "case_id": "SYN-0006",
+      "grievance_text": "OROP table arrears calculation looks short compared to peers of the same rank and qualifying service.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Checked OROP revision installment schedule; flagged installment balance for ledger review.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_02_orop_arrears"
+    },
+    {
+      "case_id": "SYN-0007",
+      "grievance_text": "Waiting for revised OROP arrear payment after circular update; nothing credited yet.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Checked OROP revision installment schedule; flagged installment balance for ledger review.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_02_orop_arrears"
+    },
+    {
+      "case_id": "SYN-0008",
+      "grievance_text": "My OROP differnce amount is still due even though neighbor with same rank got theirs.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Checked OROP revision installment schedule; flagged installment balance for ledger review.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_02_orop_arrears"
+    },
+    {
+      "case_id": "SYN-0009",
+      "grievance_text": "Submitted my annual Jeevan Pramaan life certificate in November, yet pension is still on hold.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Digital life certificate timestamp synced with disbursement portal; payment hold cleared.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_03_life_cert_sync"
+    },
+    {
+      "case_id": "SYN-0010",
+      "grievance_text": "Bank branch accepted life certifcate receipt, still portal shows KYC pending and stopped pay.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Digital life certificate timestamp synced with disbursement portal; payment hold cleared.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_03_life_cert_sync"
+    },
+    {
+      "case_id": "SYN-0011",
+      "grievance_text": "Biometric life verification failed twice at kiosk and now monthly pension got frozen.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Digital life certificate timestamp synced with disbursement portal; payment hold cleared.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_03_life_cert_sync"
+    },
+    {
+      "case_id": "SYN-0012",
+      "grievance_text": "Annual survival certificate uploaded online last month, payment has not resumed yet.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Digital life certificate timestamp synced with disbursement portal; payment hold cleared.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_03_life_cert_sync"
+    },
+    {
+      "case_id": "SYN-0013",
+      "grievance_text": "My revised PPO shows 17 years of service instead of 22 years, reducing my basic pension.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Logged PPO qualifying-service entry discrepancy for corrigendum PPO verification.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_04_ppo_mismatch"
+    },
+    {
+      "case_id": "SYN-0014",
+      "grievance_text": "Corrigendum PPO has wrong rank pay band printed, leading to lower monthly disbursement.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Logged PPO qualifying-service entry discrepancy for corrigendum PPO verification.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_04_ppo_mismatch"
+    },
+    {
+      "case_id": "SYN-0015",
+      "grievance_text": "Pension Payment Order basic figure does not match the last pay drawn certificate at discharge.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Logged PPO qualifying-service entry discrepancy for corrigendum PPO verification.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_04_ppo_mismatch"
+    },
+    {
+      "case_id": "SYN-0016",
+      "grievance_text": "My disability pension element was abruptly dropped from this month's credit without review board order.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Matched disability element expiry/continuation order with monthly pay schedule.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_05_disability_element"
+    },
+    {
+      "case_id": "SYN-0017",
+      "grievance_text": "War injury / disability percentage rounding benefit is not reflected in monthly pension amount.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Matched disability element expiry/continuation order with monthly pay schedule.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_05_disability_element"
+    },
+    {
+      "case_id": "SYN-0018",
+      "grievance_text": "Broad-banding of disability element arrears have not been paid despite sanction letter.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Matched disability element expiry/continuation order with monthly pay schedule.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_05_disability_element"
+    },
+    {
+      "case_id": "SYN-0019",
+      "grievance_text": "Disabilty component stopped after migration to new pension portal.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Matched disability element expiry/continuation order with monthly pay schedule.",
+      "status": "pending_demo",
+      "is_synthetic": true,
+      "scenario_group": "pen_05_disability_element"
+    },
+    {
+      "case_id": "SYN-0020",
+      "grievance_text": "Completed 15 years since retirement, but commuted portion of pension is still being deducted every month.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Confirmed 15-year commutation restoration date; forwarded restoration adjustment note.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_06_commutation_recovery"
+    },
+    {
+      "case_id": "SYN-0021",
+      "grievance_text": "When will full pension restoration start? Deduction continues even after 15-year mark passed.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Confirmed 15-year commutation restoration date; forwarded restoration adjustment note.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_06_commutation_recovery"
+    },
+    {
+      "case_id": "SYN-0022",
+      "grievance_text": "Commutation recovery should have ended last August; extra deductions need refund.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Confirmed 15-year commutation restoration date; forwarded restoration adjustment note.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_06_commutation_recovery"
+    },
+    {
+      "case_id": "SYN-0023",
+      "grievance_text": "Dearness Relief hike announced three months ago has not been added to my monthly pension.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Audited Dearness Relief percentage revision across recent monthly pay runs.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_07_da_dr_arrears"
+    },
+    {
+      "case_id": "SYN-0024",
+      "grievance_text": "DR percentage on my pension slip is still showing the old rate from last year.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Audited Dearness Relief percentage revision across recent monthly pay runs.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_07_da_dr_arrears"
+    },
+    {
+      "case_id": "SYN-0025",
+      "grievance_text": "DR arrears for January to March were skipped in the bank credit.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Audited Dearness Relief percentage revision across recent monthly pay runs.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_07_da_dr_arrears"
+    },
+    {
+      "case_id": "SYN-0026",
+      "grievance_text": "After migration from bank CPPC to SPARSH portal, my pension amount dropped by four thousand.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Reconciled legacy bank PPO migration to new digital pension portal profile.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_08_portal_migration"
+    },
+    {
+      "case_id": "SYN-0027",
+      "grievance_text": "Unable to see monthly pension slip after SPARSH migration and bank says account moved.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Reconciled legacy bank PPO migration to new digital pension portal profile.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_08_portal_migration"
+    },
+    {
+      "case_id": "SYN-0028",
+      "grievance_text": "Portal migration caused double TDS tax deduction from my service pension.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Reconciled legacy bank PPO migration to new digital pension portal profile.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_08_portal_migration"
+    },
+    {
+      "case_id": "SYN-0029",
+      "grievance_text": "Tax deducted wrongly on exempt disability pension component after portal switch.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Reconciled legacy bank PPO migration to new digital pension portal profile.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_08_portal_migration"
+    },
+    {
+      "case_id": "SYN-0030",
+      "grievance_text": "Changed my pension bank branch after relocation; last month payment bounced and is stuck.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Verified IFSC/bank transfer mandate update; re-queued returned disbursement.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_09_bank_account_change"
+    },
+    {
+      "case_id": "SYN-0031",
+      "grievance_text": "Submitted request to update joint bank account for service pension, but old closed account was used.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Verified IFSC/bank transfer mandate update; re-queued returned disbursement.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_09_bank_account_change"
+    },
+    {
+      "case_id": "SYN-0032",
+      "grievance_text": "IFSC code changed after bank merger and now pension transfer failed.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Verified IFSC/bank transfer mandate update; re-queued returned disbursement.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_09_bank_account_change"
+    },
+    {
+      "case_id": "SYN-0033",
+      "grievance_text": "Retirement gratuity balance and final leave encashment credit have not arrived six months post release.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Checked terminal gratuity and leave encashment settlement voucher status.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_10_agif_or_final_settlement"
+    },
+    {
+      "case_id": "SYN-0034",
+      "grievance_text": "Final settlement of terminal pay dues after discharge is partially withheld without explanation.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Checked terminal gratuity and leave encashment settlement voucher status.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_10_agif_or_final_settlement"
+    },
+    {
+      "case_id": "SYN-0035",
+      "grievance_text": "Remaining retirement gratuity installment is still unpaid.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Checked terminal gratuity and leave encashment settlement voucher status.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_10_agif_or_final_settlement"
+    },
+    {
+      "case_id": "SYN-0036",
+      "grievance_text": "Constant Attendance Allowance approved with 100 percent disability is missing from monthly pay.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Reviewed Constant Attendance Allowance eligibility endorsement on PPO.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_11_const_allowance"
+    },
+    {
+      "case_id": "SYN-0037",
+      "grievance_text": "CAA allowance stopped after annual pension revision.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Reviewed Constant Attendance Allowance eligibility endorsement on PPO.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_11_const_allowance"
+    },
+    {
+      "case_id": "SYN-0038",
+      "grievance_text": "Monthly attendant allowance arrears have not been released since revision order.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Reviewed Constant Attendance Allowance eligibility endorsement on PPO.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_11_const_allowance"
+    },
+    {
+      "case_id": "SYN-0039",
+      "grievance_text": "Suddenly half my pension was cut this month labeled recovery without any prior breakup sheet.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Generated itemized recovery ledger explaining excess payment deduction schedule.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_12_overpayment_recovery"
+    },
+    {
+      "case_id": "SYN-0040",
+      "grievance_text": "Bank is deducting huge excess-payment recovery every month; need calculation statement.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Generated itemized recovery ledger explaining excess payment deduction schedule.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "pen_12_overpayment_recovery"
+    },
+    {
+      "case_id": "SYN-0041",
+      "grievance_text": "Unexplained deduction from service pension without notice or recovery schedule.",
+      "category": "Pension or payment query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Generated itemized recovery ledger explaining excess payment deduction schedule.",
+      "status": "pending_demo",
+      "is_synthetic": true,
+      "scenario_group": "pen_12_overpayment_recovery"
+    },
+    {
+      "case_id": "SYN-0042",
+      "grievance_text": "My family pension payment has not arrived for the last two months. I submitted the required documents.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Confirmed family pension disbursement schedule and cleared bank KYC hold.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_01_payment_delay"
+    },
+    {
+      "case_id": "SYN-0043",
+      "grievance_text": "Widow family penshion did not come this month; bank staff say no instruction received.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Confirmed family pension disbursement schedule and cleared bank KYC hold.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_01_payment_delay"
+    },
+    {
+      "case_id": "SYN-0044",
+      "grievance_text": "Mother's monthly family pension stopped abruptly after March without any letter.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Confirmed family pension disbursement schedule and cleared bank KYC hold.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_01_payment_delay"
+    },
+    {
+      "case_id": "SYN-0045",
+      "grievance_text": "Family pension credit is delayed by three months even though life certificate was done.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Confirmed family pension disbursement schedule and cleared bank KYC hold.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_01_payment_delay"
+    },
+    {
+      "case_id": "SYN-0046",
+      "grievance_text": "My husband passed away four months ago; I submitted death certificate for family pension transfer but nothing started.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Logged death certificate and NOK claim bundle for family pension initiation.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_02_transfer_after_demise"
+    },
+    {
+      "case_id": "SYN-0047",
+      "grievance_text": "Applying for spouse family pension conversion after veteran's demise; claim still under process.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Logged death certificate and NOK claim bundle for family pension initiation.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_02_transfer_after_demise"
+    },
+    {
+      "case_id": "SYN-0048",
+      "grievance_text": "Father expired in January, mother is next of kin and waiting for family pension sanction.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Logged death certificate and NOK claim bundle for family pension initiation.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_02_transfer_after_demise"
+    },
+    {
+      "case_id": "SYN-0049",
+      "grievance_text": "Need to initiate ordinary family pension in widow name after pensioner death.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Logged death certificate and NOK claim bundle for family pension initiation.",
+      "status": "pending_demo",
+      "is_synthetic": true,
+      "scenario_group": "fam_02_transfer_after_demise"
+    },
+    {
+      "case_id": "SYN-0050",
+      "grievance_text": "Spouse name is missing on the PPO so family pension transfer cannot proceed.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Prepared joint-notification / spouse endorsement checklist for PPO update.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_03_nok_endorsement"
+    },
+    {
+      "case_id": "SYN-0051",
+      "grievance_text": "Mother's name spelling on pension order does not match her bank and Aadhaar for family pension.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Prepared joint-notification / spouse endorsement checklist for PPO update.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_03_nok_endorsement"
+    },
+    {
+      "case_id": "SYN-0052",
+      "grievance_text": "Post-retirement marriage NOK endorsement for future family pension has been pending a year.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Prepared joint-notification / spouse endorsement checklist for PPO update.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_03_nok_endorsement"
+    },
+    {
+      "case_id": "SYN-0053",
+      "grievance_text": "Wife's date of birth is printed wrong in PPO family details section.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Prepared joint-notification / spouse endorsement checklist for PPO update.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_03_nok_endorsement"
+    },
+    {
+      "case_id": "SYN-0054",
+      "grievance_text": "Enhanced rate of family pension was reduced too early before the seven-year period ended.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Verified enhanced vs. ordinary family pension transition window and arrears.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_04_enhanced_rate"
+    },
+    {
+      "case_id": "SYN-0055",
+      "grievance_text": "Eligible for special family pension after service-attributable demise, but receiving only ordinary rate.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Verified enhanced vs. ordinary family pension transition window and arrears.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_04_enhanced_rate"
+    },
+    {
+      "case_id": "SYN-0056",
+      "grievance_text": "Liberalized family pension revision arrears for war widow have not been released.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Verified enhanced vs. ordinary family pension transition window and arrears.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_04_enhanced_rate"
+    },
+    {
+      "case_id": "SYN-0057",
+      "grievance_text": "After both parents passed away, applying for family pension continuation for permanently disabled dependent son.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Reviewed unmarried/disabled dependent child family pension continuation documents.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_05_dependent_child_or_parent"
+    },
+    {
+      "case_id": "SYN-0058",
+      "grievance_text": "Unmarried daughter family pension transfer after widow's demise has been stuck for six months.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Reviewed unmarried/disabled dependent child family pension continuation documents.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_05_dependent_child_or_parent"
+    },
+    {
+      "case_id": "SYN-0059",
+      "grievance_text": "Dependent elderly mother seeking family pension after unmarried soldier's death.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Reviewed unmarried/disabled dependent child family pension continuation documents.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_05_dependent_child_or_parent"
+    },
+    {
+      "case_id": "SYN-0060",
+      "grievance_text": "Divorced dependent daughter family pension claim needs status check.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Reviewed unmarried/disabled dependent child family pension continuation documents.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_05_dependent_child_or_parent"
+    },
+    {
+      "case_id": "SYN-0061",
+      "grievance_text": "Dual family pension along with civil service pension was stopped by the paying bank.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Checked dual family pension entitlement documentation under civil + military rules.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_06_dual_family_pension"
+    },
+    {
+      "case_id": "SYN-0062",
+      "grievance_text": "Requesting restoration of military family pension alongside state government pension.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Checked dual family pension entitlement documentation under civil + military rules.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_06_dual_family_pension"
+    },
+    {
+      "case_id": "SYN-0063",
+      "grievance_text": "Bank asked to refund military family pension saying dual pension is not allowed, please clarify.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Checked dual family pension entitlement documentation under civil + military rules.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_06_dual_family_pension"
+    },
+    {
+      "case_id": "SYN-0064",
+      "grievance_text": "Widow submitted non-remarriage certificate and life certificate at ZSB, yet family pension remains frozen.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Updated elderly widow life certificate and remarriage declaration status.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_07_widow_life_cert"
+    },
+    {
+      "case_id": "SYN-0065",
+      "grievance_text": "Bedridden elderly widow could not complete biometric life check; home verification requested for family pension.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Updated elderly widow life certificate and remarriage declaration status.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_07_widow_life_cert"
+    },
+    {
+      "case_id": "SYN-0066",
+      "grievance_text": "Annual non-employment and non-remarriage declaration uploaded, family pension still paused.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Updated elderly widow life certificate and remarriage declaration status.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_07_widow_life_cert"
+    },
+    {
+      "case_id": "SYN-0067",
+      "grievance_text": "Family pension for missing serviceman's next of kin has not commenced despite police report.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Routed presumed-demise / missing personnel NOK family pension documentation.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_08_missing_soldier_nok"
+    },
+    {
+      "case_id": "SYN-0068",
+      "grievance_text": "NOK grant and interim family pension delayed after personnel declared missing.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Routed presumed-demise / missing personnel NOK family pension documentation.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_08_missing_soldier_nok"
+    },
+    {
+      "case_id": "SYN-0069",
+      "grievance_text": "Next-of-kin awaiting family pension sanction order following court declaration.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Routed presumed-demise / missing personnel NOK family pension documentation.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_08_missing_soldier_nok"
+    },
+    {
+      "case_id": "SYN-0070",
+      "grievance_text": "Fixed Medical Allowance was removed from my mother's family pension even though she has no ECHS facility nearby.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Re-enabled Fixed Medical Allowance in widow's monthly family pension.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_09_fma_widow"
+    },
+    {
+      "case_id": "SYN-0071",
+      "grievance_text": "FMA arrears for family pensioner living in non-ECHS rural district are unpaid.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Re-enabled Fixed Medical Allowance in widow's monthly family pension.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_09_fma_widow"
+    },
+    {
+      "case_id": "SYN-0072",
+      "grievance_text": "Widow family pension slip missing monthly medical allowance component.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Re-enabled Fixed Medical Allowance in widow's monthly family pension.",
+      "status": "pending_demo",
+      "is_synthetic": true,
+      "scenario_group": "fam_09_fma_widow"
+    },
+    {
+      "case_id": "SYN-0073",
+      "grievance_text": "Widow family pension was not revised under latest OROP circular while others received arrears.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Recalculated OROP family pension table revision for widow beneficiary.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_10_orop_family_arrears"
+    },
+    {
+      "case_id": "SYN-0074",
+      "grievance_text": "Family pensioner OROP installment did not reflect in mother's account.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Recalculated OROP family pension table revision for widow beneficiary.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_10_orop_family_arrears"
+    },
+    {
+      "case_id": "SYN-0075",
+      "grievance_text": "OROP revision arrears for family pension still pending verification.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Recalculated OROP family pension table revision for widow beneficiary.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_10_orop_family_arrears"
+    },
+    {
+      "case_id": "SYN-0076",
+      "grievance_text": "Veteran passed away before receiving OROP arrears; as legal heir NOK claiming lifetime arrears.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Processed Lifetime Arrears (LTA) claim checklist for deceased veteran's NOK.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_11_lifetime_arrears_lta"
+    },
+    {
+      "case_id": "SYN-0077",
+      "grievance_text": "Lifetime arrears of unpaid pension up to date of death have not been paid to widow.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Processed Lifetime Arrears (LTA) claim checklist for deceased veteran's NOK.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_11_lifetime_arrears_lta"
+    },
+    {
+      "case_id": "SYN-0078",
+      "grievance_text": "Submitted legal heir certificate for deceased father's unpaid pension balance.",
+      "category": "Family pension or next-of-kin query",
+      "demo_queue": "Pension Review",
+      "resolution_summary": "Synthetic resolution: Processed Lifetime Arrears (LTA) claim checklist for deceased veteran's NOK.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "fam_11_lifetime_arrears_lta"
+    },
+    {
+      "case_id": "SYN-0079",
+      "grievance_text": "Applied for new 64KB ECHS smart card five months ago; status still shows pending verification.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Verified ECHS 64KB smart card printing queue and polyclinic pickup status.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_01_echs_card_delay"
+    },
+    {
+      "case_id": "SYN-0080",
+      "grievance_text": "Dependent ECHS medical card renewal stuck online; unable to get medicines at polyclinic.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Verified ECHS 64KB smart card printing queue and polyclinic pickup status.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_01_echs_card_delay"
+    },
+    {
+      "case_id": "SYN-0081",
+      "grievance_text": "Lost my ECHS smart card and replacement application has not moved for weeks.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Verified ECHS 64KB smart card printing queue and polyclinic pickup status.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_01_echs_card_delay"
+    },
+    {
+      "case_id": "SYN-0082",
+      "grievance_text": "ECHS temporary slip expired before permanent smart card arrived.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Verified ECHS 64KB smart card printing queue and polyclinic pickup status.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_01_echs_card_delay"
+    },
+    {
+      "case_id": "SYN-0083",
+      "grievance_text": "Empanelled hospital refused cashless admission for cardiac procedure despite valid ECHS referral.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Escalated empanelled hospital billing desk dispute for cashless ECHS coverage.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_02_cashless_refusal"
+    },
+    {
+      "case_id": "SYN-0084",
+      "grievance_text": "Private hospital on ECHS panel is demanding upfront deposit for emergency surgery.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Escalated empanelled hospital billing desk dispute for cashless ECHS coverage.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_02_cashless_refusal"
+    },
+    {
+      "case_id": "SYN-0085",
+      "grievance_text": "Hospitl billing desk rejected ECHS card saying portal server is not validating referral.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Escalated empanelled hospital billing desk dispute for cashless ECHS coverage.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_02_cashless_refusal"
+    },
+    {
+      "case_id": "SYN-0086",
+      "grievance_text": "Cashless bed denied to elderly veteran parent at empanelled clinic.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Escalated empanelled hospital billing desk dispute for cashless ECHS coverage.",
+      "status": "pending_demo",
+      "is_synthetic": true,
+      "scenario_group": "hlt_02_cashless_refusal"
+    },
+    {
+      "case_id": "SYN-0087",
+      "grievance_text": "Submitted emergency hospitalization medical reimbursement bills eight months ago; still no payment.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Audited emergency non-empanelled hospitalization bills for ECHS reimbursement.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_03_reimbursement_claim"
+    },
+    {
+      "case_id": "SYN-0088",
+      "grievance_text": "ECHS medical claim for non-empanelled ICU admission returned with vague objection.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Audited emergency non-empanelled hospitalization bills for ECHS reimbursement.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_03_reimbursement_claim"
+    },
+    {
+      "case_id": "SYN-0089",
+      "grievance_text": "Partial reimbursement approved for knee surgery, remaining pharmacy bills were cut unfairly.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Audited emergency non-empanelled hospitalization bills for ECHS reimbursement.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_03_reimbursement_claim"
+    },
+    {
+      "case_id": "SYN-0090",
+      "grievance_text": "Pending reimbursement for emergency ambulance and trauma care bill.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Audited emergency non-empanelled hospitalization bills for ECHS reimbursement.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_03_reimbursement_claim"
+    },
+    {
+      "case_id": "SYN-0091",
+      "grievance_text": "Blood pressure and diabetes medicines are repeatedly out of stock at our ECHS polyclinic.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Logged chronic medication NA (Not Available) indent and local purchase authorization.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_04_polyclinic_medicines"
+    },
+    {
+      "case_id": "SYN-0092",
+      "grievance_text": "Polyclinic not issuing NA certificate for unavailable oncology drugs, forcing out-of-pocket purchase.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Logged chronic medication NA (Not Available) indent and local purchase authorization.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_04_polyclinic_medicines"
+    },
+    {
+      "case_id": "SYN-0093",
+      "grievance_text": "Long wait and stockout of insulin at local ECHS dispensary for senior veterans.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Logged chronic medication NA (Not Available) indent and local purchase authorization.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_04_polyclinic_medicines"
+    },
+    {
+      "case_id": "SYN-0094",
+      "grievance_text": "Need urgent oncology specialist referral from polyclinic but appointment slots are full for three weeks.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Coordinated specialist referral validity extension between polyclinic and regional center.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_05_referral_bottleneck"
+    },
+    {
+      "case_id": "SYN-0095",
+      "grievance_text": "MRI diagnostic referral expired due to hospital waiting list and renewal is blocked on portal.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Coordinated specialist referral validity extension between polyclinic and regional center.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_05_referral_bottleneck"
+    },
+    {
+      "case_id": "SYN-0096",
+      "grievance_text": "Referral for dialysis continuation requires repeated weekly visits by wheelchair-bound veteran.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Coordinated specialist referral validity extension between polyclinic and regional center.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_05_referral_bottleneck"
+    },
+    {
+      "case_id": "SYN-0097",
+      "grievance_text": "Dependent parent ECHS card got blocked automatically without reminder to upload income proof.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Reviewed annual income/dependency validation to unblock dependent ECHS medical card.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_06_dependent_card_block"
+    },
+    {
+      "case_id": "SYN-0098",
+      "grievance_text": "Uploaded Form 26AS for dependent mother yet ECHS medical card remains deactivated.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Reviewed annual income/dependency validation to unblock dependent ECHS medical card.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_06_dependent_card_block"
+    },
+    {
+      "case_id": "SYN-0099",
+      "grievance_text": "Disabled child dependency extension under ECHS medical scheme is pending approval.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Reviewed annual income/dependency validation to unblock dependent ECHS medical card.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_06_dependent_card_block"
+    },
+    {
+      "case_id": "SYN-0100",
+      "grievance_text": "Sanction for digital hearing aid under ECHS has been pending with regional center for four months.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Checked medical appliance sanction rate for hearing aid / prosthesis replacement.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_07_dental_hearing_equipment"
+    },
+    {
+      "case_id": "SYN-0101",
+      "grievance_text": "Dental denture / implant reimbursement under ECHS was rejected without reason.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Checked medical appliance sanction rate for hearing aid / prosthesis replacement.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_07_dental_hearing_equipment"
+    },
+    {
+      "case_id": "SYN-0102",
+      "grievance_text": "CPAP machine for sleep apnea prescribed by specialist is awaiting ECHS approval.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Checked medical appliance sanction rate for hearing aid / prosthesis replacement.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_07_dental_hearing_equipment"
+    },
+    {
+      "case_id": "SYN-0103",
+      "grievance_text": "Shifted to another city and requested change of parent ECHS polyclinic; still mapped to old town.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Updated parent polyclinic mapping after veteran's change of residential station.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_08_poly_transfer"
+    },
+    {
+      "case_id": "SYN-0104",
+      "grievance_text": "Unable to avail outpatient care in new district because polyclinic transfer request is stuck.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Updated parent polyclinic mapping after veteran's change of residential station.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_08_poly_transfer"
+    },
+    {
+      "case_id": "SYN-0105",
+      "grievance_text": "Out-of-station temporary ECHS medical treatment permission not reflecting.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Updated parent polyclinic mapping after veteran's change of residential station.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_08_poly_transfer"
+    },
+    {
+      "case_id": "SYN-0106",
+      "grievance_text": "Referred to nearest military hospital for cataract surgery, but date has not been allotted in two months.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Clarified outpatient/inpatient referral coordination with nearest service hospital.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_09_mh_military_hospital"
+    },
+    {
+      "case_id": "SYN-0107",
+      "grievance_text": "Lab test report from service hospital lost between ECHS polyclinic and surgical ward.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Clarified outpatient/inpatient referral coordination with nearest service hospital.",
+      "status": "pending_demo",
+      "is_synthetic": true,
+      "scenario_group": "hlt_09_mh_military_hospital"
+    },
+    {
+      "case_id": "SYN-0108",
+      "grievance_text": "Veteran turned away from military hospital OPD due to portal sync mismatch.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Clarified outpatient/inpatient referral coordination with nearest service hospital.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_09_mh_military_hospital"
+    },
+    {
+      "case_id": "SYN-0109",
+      "grievance_text": "My wife's photo and blood group are printed wrong on the new ECHS smart card.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Corrected dependent DOB/blood-group mismatch on ECHS card portal.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_10_card_data_error"
+    },
+    {
+      "case_id": "SYN-0110",
+      "grievance_text": "ECHS portal shows wrong date of birth for dependent son, blocking hospital admission.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Corrected dependent DOB/blood-group mismatch on ECHS card portal.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_10_card_data_error"
+    },
+    {
+      "case_id": "SYN-0111",
+      "grievance_text": "Spelling mistake in veteran name on ECHS card causes mismatch with Aadhaar at clinic.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Corrected dependent DOB/blood-group mismatch on ECHS card portal.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_10_card_data_error"
+    },
+    {
+      "case_id": "SYN-0112",
+      "grievance_text": "After husband's death, my dependent ECHS card stopped working and needs conversion to widow primary card.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Assisted widow transition of primary ECHS membership after veteran's demise.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_11_widow_echs_eligibility"
+    },
+    {
+      "case_id": "SYN-0113",
+      "grievance_text": "Widow unable to access polyclinic treatment while ECHS membership transfer is pending.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Assisted widow transition of primary ECHS membership after veteran's demise.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_11_widow_echs_eligibility"
+    },
+    {
+      "case_id": "SYN-0114",
+      "grievance_text": "Need guidance to switch ECHS card from spouse dependent to primary family pensioner.",
+      "category": "Healthcare or ECHS query",
+      "demo_queue": "Healthcare Support",
+      "resolution_summary": "Synthetic resolution: Assisted widow transition of primary ECHS membership after veteran's demise.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "hlt_11_widow_echs_eligibility"
+    },
+    {
+      "case_id": "SYN-0115",
+      "grievance_text": "Lost my original discharge book and service certificates during house shifting; need duplicate copy.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Issued duplicate discharge book checklist and affidavit verification steps.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_01_discharge_book_lost"
+    },
+    {
+      "case_id": "SYN-0116",
+      "grievance_text": "Discharge book damaged in monsoon flood, requesting certified duplicate from Record Office.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Issued duplicate discharge book checklist and affidavit verification steps.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_01_discharge_book_lost"
+    },
+    {
+      "case_id": "SYN-0117",
+      "grievance_text": "How to obtain duplicate discharge certificate when original papers were stolen?",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Issued duplicate discharge book checklist and affidavit verification steps.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_01_discharge_book_lost"
+    },
+    {
+      "case_id": "SYN-0118",
+      "grievance_text": "My date of birth in discharge book differs by two years from PAN and Aadhaar records.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Logged Gazette / matriculation proof for service record name/DOB correction.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_02_dob_name_correction"
+    },
+    {
+      "case_id": "SYN-0119",
+      "grievance_text": "Middle name spelling mistake in service discharge certificate needs official correction.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Logged Gazette / matriculation proof for service record name/DOB correction.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_02_dob_name_correction"
+    },
+    {
+      "case_id": "SYN-0120",
+      "grievance_text": "Father's name has a typo in my service records and needs rectification.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Logged Gazette / matriculation proof for service record name/DOB correction.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_02_dob_name_correction"
+    },
+    {
+      "case_id": "SYN-0121",
+      "grievance_text": "Documnt correction for wife name spelling in Record Office sheet pending since May.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Logged Gazette / matriculation proof for service record name/DOB correction.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_02_dob_name_correction"
+    },
+    {
+      "case_id": "SYN-0122",
+      "grievance_text": "Need certified copy of Part II order publishing my daughter's birth in service records.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Requested Record Office extract of published Part II order for family/child entry.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_03_part_ii_order"
+    },
+    {
+      "case_id": "SYN-0123",
+      "grievance_text": "Marriage Part II order was published before retirement but copy is missing from dossier.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Requested Record Office extract of published Part II order for family/child entry.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_03_part_ii_order"
+    },
+    {
+      "case_id": "SYN-0124",
+      "grievance_text": "Child name entry in Part II order never got updated at Record Office.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Requested Record Office extract of published Part II order for family/child entry.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_03_part_ii_order"
+    },
+    {
+      "case_id": "SYN-0125",
+      "grievance_text": "Requesting Part-2 order verification for post-discharge marriage registration.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Requested Record Office extract of published Part II order for family/child entry.",
+      "status": "pending_demo",
+      "is_synthetic": true,
+      "scenario_group": "rec_03_part_ii_order"
+    },
+    {
+      "case_id": "SYN-0126",
+      "grievance_text": "Applied at Zila Sainik Board for ESM identity card three months back; card not issued yet.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Processed ZSB Ex-Servicemen identity card issuance/renewal verification.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_04_esm_id_card"
+    },
+    {
+      "case_id": "SYN-0127",
+      "grievance_text": "Widow identity card renewal at RSB is pending biometric verification.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Processed ZSB Ex-Servicemen identity card issuance/renewal verification.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_04_esm_id_card"
+    },
+    {
+      "case_id": "SYN-0128",
+      "grievance_text": "Lost Ex-Serviceman I-card and need duplicate ID issued by district Sainik board.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Processed ZSB Ex-Servicemen identity card issuance/renewal verification.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_04_esm_id_card"
+    },
+    {
+      "case_id": "SYN-0129",
+      "grievance_text": "Need official service particulars and character certificate for civil verification.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Compiled verified statement of qualifying service and character certificate.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_05_qualifying_service_cert"
+    },
+    {
+      "case_id": "SYN-0130",
+      "grievance_text": "Requesting verified sheet roll showing exact qualifying service days and medals earned.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Compiled verified statement of qualifying service and character certificate.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_05_qualifying_service_cert"
+    },
+    {
+      "case_id": "SYN-0131",
+      "grievance_text": "Record office has not replied to request for non-effective service certificate.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Compiled verified statement of qualifying service and character certificate.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_05_qualifying_service_cert"
+    },
+    {
+      "case_id": "SYN-0132",
+      "grievance_text": "CSD grocery smart card expired and renewal form needs record office service stamp.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Verified discharge particulars required to unblock/renew CSD smart card.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_06_csd_canteen_card"
+    },
+    {
+      "case_id": "SYN-0133",
+      "grievance_text": "Widow CSD canteen card transfer blocked due to missing discharge book endorsement.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Verified discharge particulars required to unblock/renew CSD smart card.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_06_csd_canteen_card"
+    },
+    {
+      "case_id": "SYN-0134",
+      "grievance_text": "CSD liquor/grocery card blocked for data mismatch with service number.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Verified discharge particulars required to unblock/renew CSD smart card.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_06_csd_canteen_card"
+    },
+    {
+      "case_id": "SYN-0135",
+      "grievance_text": "Need certified copy of my Release Medical Board proceedings from 2012 from records archive.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Requested certified archive copy of Release Medical Board (RMB) proceedings.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_07_medical_board_papers"
+    },
+    {
+      "case_id": "SYN-0136",
+      "grievance_text": "Invaliding Medical Board sheet missing from personal dossier; need attested copy.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Requested certified archive copy of Release Medical Board (RMB) proceedings.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_07_medical_board_papers"
+    },
+    {
+      "case_id": "SYN-0137",
+      "grievance_text": "Hospitalization sheet and injury report from service period needed for record verification.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Requested certified archive copy of Release Medical Board (RMB) proceedings.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_07_medical_board_papers"
+    },
+    {
+      "case_id": "SYN-0138",
+      "grievance_text": "Relocated to another state and need ZSB registration transfer NOC from old district office.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Coordinated inter-district Zila Sainik Board registration NOC transfer.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_08_zsb_transfer"
+    },
+    {
+      "case_id": "SYN-0139",
+      "grievance_text": "Sainik board online portal still shows my old district address and blocks state documentation.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Coordinated inter-district Zila Sainik Board registration NOC transfer.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_08_zsb_transfer"
+    },
+    {
+      "case_id": "SYN-0140",
+      "grievance_text": "Inter-state Sainik welfare registration transfer pending verification.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Coordinated inter-district Zila Sainik Board registration NOC transfer.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_08_zsb_transfer"
+    },
+    {
+      "case_id": "SYN-0141",
+      "grievance_text": "Service medal earned during tenure is not entered in my discharge certificate.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Verified medal/campaign star entitlement entry in veteran's service sheet.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_09_medal_gallantry_record"
+    },
+    {
+      "case_id": "SYN-0142",
+      "grievance_text": "Need duplicate citation or award verification certificate from Record Office.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Verified medal/campaign star entitlement entry in veteran's service sheet.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_09_medal_gallantry_record"
+    },
+    {
+      "case_id": "SYN-0143",
+      "grievance_text": "Sena medal / operational star missing from record extract.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Verified medal/campaign star entitlement entry in veteran's service sheet.",
+      "status": "pending_demo",
+      "is_synthetic": true,
+      "scenario_group": "rec_09_medal_gallantry_record"
+    },
+    {
+      "case_id": "SYN-0144",
+      "grievance_text": "Discharge book omits my acting Havildar promotion entry; need record amendment.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Issued attested extract confirming last rank held and technical trade group.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_10_rank_trade_attestation"
+    },
+    {
+      "case_id": "SYN-0145",
+      "grievance_text": "Need attested copy confirming military trade group classification for records.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Issued attested extract confirming last rank held and technical trade group.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_10_rank_trade_attestation"
+    },
+    {
+      "case_id": "SYN-0146",
+      "grievance_text": "Service number prefix mismatch in old handwritten discharge register.",
+      "category": "Records or documentation",
+      "demo_queue": "Records Review",
+      "resolution_summary": "Synthetic resolution: Issued attested extract confirming last rank held and technical trade group.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "rec_10_rank_trade_attestation"
+    },
+    {
+      "case_id": "SYN-0147",
+      "grievance_text": "Applied for PM Scholarship / KSB education grant for my son's engineering course; payment not received.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Checked KSB/state education grant verification and bank DBT status.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_01_education_scholarship"
+    },
+    {
+      "case_id": "SYN-0148",
+      "grievance_text": "Daughter's school education financial assistance under veteran welfare scheme stuck at RSB verification.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Checked KSB/state education grant verification and bank DBT status.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_01_education_scholarship"
+    },
+    {
+      "case_id": "SYN-0149",
+      "grievance_text": "Annual renewal of children education grant rejected due to unclear fee receipt upload.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Checked KSB/state education grant verification and bank DBT status.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_01_education_scholarship"
+    },
+    {
+      "case_id": "SYN-0150",
+      "grievance_text": "College scholarship money for ESM ward not credited even after merit list approval.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Checked KSB/state education grant verification and bank DBT status.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_01_education_scholarship"
+    },
+    {
+      "case_id": "SYN-0151",
+      "grievance_text": "Submitted application for daughter marriage welfare grant four months ago with no update.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Verified daughter marriage assistance grant documents and queue position.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_02_daughter_marriage"
+    },
+    {
+      "case_id": "SYN-0152",
+      "grievance_text": "Marriage assistance grant from Kendriya Sainik Board marked under scrutiny since January.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Verified daughter marriage assistance grant documents and queue position.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_02_daughter_marriage"
+    },
+    {
+      "case_id": "SYN-0153",
+      "grievance_text": "Widow applied for daughter wedding financial aid; ZSB asked for duplicate invitation card.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Verified daughter marriage assistance grant documents and queue position.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_02_daughter_marriage"
+    },
+    {
+      "case_id": "SYN-0154",
+      "grievance_text": "Financial grant for second daughter's marriage still awaiting disbursement.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Verified daughter marriage assistance grant documents and queue position.",
+      "status": "pending_demo",
+      "is_synthetic": true,
+      "scenario_group": "wlf_02_daughter_marriage"
+    },
+    {
+      "case_id": "SYN-0155",
+      "grievance_text": "Non-pensioner elderly veteran over 65 requesting monthly penury financial assistance.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Reviewed non-pensioner ESM / widow penury grant income eligibility bundle.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_03_penury_non_pensioner"
+    },
+    {
+      "case_id": "SYN-0156",
+      "grievance_text": "Poor widow of non-pensioner ex-serviceman applied for poverty relief grant; no reply yet.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Reviewed non-pensioner ESM / widow penury grant income eligibility bundle.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_03_penury_non_pensioner"
+    },
+    {
+      "case_id": "SYN-0157",
+      "grievance_text": "Need help renewing annual penury assistance grant for indigent veteran family.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Reviewed non-pensioner ESM / widow penury grant income eligibility bundle.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_03_penury_non_pensioner"
+    },
+    {
+      "case_id": "SYN-0158",
+      "grievance_text": "Non-pensioner veteran hardship stipend stopped after portal update.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Reviewed non-pensioner ESM / widow penury grant income eligibility bundle.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_03_penury_non_pensioner"
+    },
+    {
+      "case_id": "SYN-0159",
+      "grievance_text": "Disabled veteran applied for motorized wheelchair welfare grant six months ago.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Checked modified scooter / motorized wheelchair welfare subsidy sanction.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_04_mobility_aid_grant"
+    },
+    {
+      "case_id": "SYN-0160",
+      "grievance_text": "Subsidy request for modified three-wheeler scooter under welfare fund is still pending.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Checked modified scooter / motorized wheelchair welfare subsidy sanction.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_04_mobility_aid_grant"
+    },
+    {
+      "case_id": "SYN-0161",
+      "grievance_text": "Financial aid for prosthetic limb replacement from benevolent fund awaiting approval.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Checked modified scooter / motorized wheelchair welfare subsidy sanction.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_04_mobility_aid_grant"
+    },
+    {
+      "case_id": "SYN-0162",
+      "grievance_text": "House roof collapsed during cyclone; seeking emergency house repair welfare grant.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Logged house-damage relief assessment for benevolent distress fund review.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_05_disaster_home_repair"
+    },
+    {
+      "case_id": "SYN-0163",
+      "grievance_text": "Flood damaged household belongings, applied for natural calamity distress relief fund.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Logged house-damage relief assessment for benevolent distress fund review.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_05_disaster_home_repair"
+    },
+    {
+      "case_id": "SYN-0164",
+      "grievance_text": "Fire accident at home; elderly veteran requesting immediate benevolent financial relief.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Logged house-damage relief assessment for benevolent distress fund review.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_05_disaster_home_repair"
+    },
+    {
+      "case_id": "SYN-0165",
+      "grievance_text": "Applied for funeral grant after retired soldier's demise; local board has not released funds.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Processed funeral expense financial assistance claim for bereaved NOK.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_06_funeral_grant"
+    },
+    {
+      "case_id": "SYN-0166",
+      "grievance_text": "Bereaved widow requesting immediate last-rites financial assistance reimbursement.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Processed funeral expense financial assistance claim for bereaved NOK.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_06_funeral_grant"
+    },
+    {
+      "case_id": "SYN-0167",
+      "grievance_text": "Funeral grant sanction letter received but amount not transferred to bank.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Processed funeral expense financial assistance claim for bereaved NOK.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_06_funeral_grant"
+    },
+    {
+      "case_id": "SYN-0168",
+      "grievance_text": "Non-ECHS elderly veteran seeking serious-ailment benevolent financial grant for cancer care.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Routed serious-ailment financial aid request for non-ECHS/high-cost shortfall.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_07_medical_distress_grant"
+    },
+    {
+      "case_id": "SYN-0169",
+      "grievance_text": "Requested orphan/dependent special welfare stipend for orphaned children of deceased veteran.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Routed serious-ailment financial aid request for non-ECHS/high-cost shortfall.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_07_medical_distress_grant"
+    },
+    {
+      "case_id": "SYN-0170",
+      "grievance_text": "Financial assistance from welfare fund needed for uncovered home nursing expenses.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Routed serious-ailment financial aid request for non-ECHS/high-cost shortfall.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_07_medical_distress_grant"
+    },
+    {
+      "case_id": "SYN-0171",
+      "grievance_text": "Hostel subsidy for veteran's child studying in Sainik hostel is pending since last term.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Verified Sainik School / war-memorial hostel boarding subsidy application.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_08_hostel_subsidy"
+    },
+    {
+      "case_id": "SYN-0172",
+      "grievance_text": "Boarding and lodging grant reimbursement for orphan ward delayed.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Verified Sainik School / war-memorial hostel boarding subsidy application.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_08_hostel_subsidy"
+    },
+    {
+      "case_id": "SYN-0173",
+      "grievance_text": "Book and uniform welfare allowance for school-going ESM children not credited.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Verified Sainik School / war-memorial hostel boarding subsidy application.",
+      "status": "pending_demo",
+      "is_synthetic": true,
+      "scenario_group": "wlf_08_hostel_subsidy"
+    },
+    {
+      "case_id": "SYN-0174",
+      "grievance_text": "Widow applied for small tailoring machine / self-reliance welfare grant at Sainik board.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Reviewed widow self-reliance sewing/small-enterprise welfare grant.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_09_vocational_widow_aid"
+    },
+    {
+      "case_id": "SYN-0175",
+      "grievance_text": "Financial aid for widow vocational kit under state welfare fund still awaiting sanction.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Reviewed widow self-reliance sewing/small-enterprise welfare grant.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_09_vocational_widow_aid"
+    },
+    {
+      "case_id": "SYN-0176",
+      "grievance_text": "One-time rehabilitation grant for disabled soldier's spouse not yet sanctioned.",
+      "category": "Welfare or financial assistance",
+      "demo_queue": "Welfare Assistance Desk",
+      "resolution_summary": "Synthetic resolution: Reviewed widow self-reliance sewing/small-enterprise welfare grant.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "wlf_09_vocational_widow_aid"
+    },
+    {
+      "case_id": "SYN-0177",
+      "grievance_text": "Need civilian qualification equivalency certificate for my military vehicle mechanic trade to apply for PSU job.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Provided NCO/trade-to-civilian qualification equivalency mapping guidance.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_01_trade_equivalency"
+    },
+    {
+      "case_id": "SYN-0178",
+      "grievance_text": "Recruiter rejected my army signals trade diploma; need official equivalency letter for civilian post.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Provided NCO/trade-to-civilian qualification equivalency mapping guidance.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_01_trade_equivalency"
+    },
+    {
+      "case_id": "SYN-0179",
+      "grievance_text": "Applying for railway technician exam and need armed forces trade equivalency certificate.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Provided NCO/trade-to-civilian qualification equivalency mapping guidance.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_01_trade_equivalency"
+    },
+    {
+      "case_id": "SYN-0180",
+      "grievance_text": "Electrical trade certificate from service not recognized by state recruitment board.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Provided NCO/trade-to-civilian qualification equivalency mapping guidance.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_01_trade_equivalency"
+    },
+    {
+      "case_id": "SYN-0181",
+      "grievance_text": "Registered for DGR cybersecurity resettlement training course, but batch allotment has not come.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Checked DGR pre-release/resettlement training batch seat allotment.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_02_dgr_resettlement_course"
+    },
+    {
+      "case_id": "SYN-0182",
+      "grievance_text": "Completed 24-week resettlement management course; awaiting final course completion certificate.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Checked DGR pre-release/resettlement training batch seat allotment.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_02_dgr_resettlement_course"
+    },
+    {
+      "case_id": "SYN-0183",
+      "grievance_text": "Seeking information on upcoming logistics and supply-chain reskilling courses for retiring soldiers.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Checked DGR pre-release/resettlement training batch seat allotment.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_02_dgr_resettlement_course"
+    },
+    {
+      "case_id": "SYN-0184",
+      "grievance_text": "Training stipend / seat confirmation for vocational reskilling batch is pending.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Checked DGR pre-release/resettlement training batch seat allotment.",
+      "status": "pending_demo",
+      "is_synthetic": true,
+      "scenario_group": "emp_02_dgr_resettlement_course"
+    },
+    {
+      "case_id": "SYN-0185",
+      "grievance_text": "Bank exam interview panel questioned my ESM quota eligibility because I retired before 15 years.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Clarified ESM reservation / age-relaxation certificate rules for civil recruitment.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_03_esm_quota_verification"
+    },
+    {
+      "case_id": "SYN-0186",
+      "grievance_text": "Need verification letter confirming Ex-Serviceman reservation status for state police recruitment.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Clarified ESM reservation / age-relaxation certificate rules for civil recruitment.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_03_esm_quota_verification"
+    },
+    {
+      "case_id": "SYN-0187",
+      "grievance_text": "Employer denied age relaxation benefit under ESM category despite valid discharge papers.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Clarified ESM reservation / age-relaxation certificate rules for civil recruitment.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_03_esm_quota_verification"
+    },
+    {
+      "case_id": "SYN-0188",
+      "grievance_text": "Clarification needed on availing second-time ESM job reservation after joining Group C post.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Clarified ESM reservation / age-relaxation certificate rules for civil recruitment.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_03_esm_quota_verification"
+    },
+    {
+      "case_id": "SYN-0189",
+      "grievance_text": "Applied for DGR security agency sponsorship renewal for veteran employment; inspection pending.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Reviewed DGR security agency empanelment / sponsorship renewal checklist.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_04_security_agency"
+    },
+    {
+      "case_id": "SYN-0190",
+      "grievance_text": "Security guard placement wage arrears with empanelled agency employing ex-servicemen.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Reviewed DGR security agency empanelment / sponsorship renewal checklist.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_04_security_agency"
+    },
+    {
+      "case_id": "SYN-0191",
+      "grievance_text": "Seeking registration on DGR portal to start veteran-owned security service.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Reviewed DGR security agency empanelment / sponsorship renewal checklist.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_04_security_agency"
+    },
+    {
+      "case_id": "SYN-0192",
+      "grievance_text": "Uploaded resume on ESM job placement portal three months ago; no interview calls or job fair alerts.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Updated veteran job portal profile and scheduled regional placement fair invite.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_05_job_fair_placement"
+    },
+    {
+      "case_id": "SYN-0193",
+      "grievance_text": "Looking for second-career corporate administration or facility manager placement after retirement.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Updated veteran job portal profile and scheduled regional placement fair invite.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_05_job_fair_placement"
+    },
+    {
+      "case_id": "SYN-0194",
+      "grievance_text": "Unable to update technical skills on resettlement employment portal.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Updated veteran job portal profile and scheduled regional placement fair invite.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_05_job_fair_placement"
+    },
+    {
+      "case_id": "SYN-0195",
+      "grievance_text": "Re-employed in a public sector bank as clerk, but prior military service pay fixation is not done.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Provided pay-protection reference checklist for re-employed ESM in civil dept.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_06_pay_fixation_reemployed"
+    },
+    {
+      "case_id": "SYN-0196",
+      "grievance_text": "Civil employer has not counted my past armed forces service for pension/pay protection.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Provided pay-protection reference checklist for re-employed ESM in civil dept.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_06_pay_fixation_reemployed"
+    },
+    {
+      "case_id": "SYN-0197",
+      "grievance_text": "Pay fixation anomaly for ex-serviceman re-employed in central government office.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Provided pay-protection reference checklist for re-employed ESM in civil dept.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_06_pay_fixation_reemployed"
+    },
+    {
+      "case_id": "SYN-0198",
+      "grievance_text": "Applied under veteran self-employment loan scheme to start small transport business; bank wants sponsorship.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Routed SEMFEX / coal-tipper / CNG station self-employment scheme query.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_07_entrepreneurship_loan"
+    },
+    {
+      "case_id": "SYN-0199",
+      "grievance_text": "Waiting for DGR sponsorship letter for allotment of retail outlet / CNG dealership.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Routed SEMFEX / coal-tipper / CNG station self-employment scheme query.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_07_entrepreneurship_loan"
+    },
+    {
+      "case_id": "SYN-0200",
+      "grievance_text": "Need guidance on entrepreneurship subsidy for setting up dairy farm post retirement.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Routed SEMFEX / coal-tipper / CNG station self-employment scheme query.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_07_entrepreneurship_loan"
+    },
+    {
+      "case_id": "SYN-0201",
+      "grievance_text": "Want to convert military heavy-vehicle driving license into civilian commercial transport permit.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Processed heavy-vehicle driving / IT skill certification conversion form.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_08_skill_cert_it_driver"
+    },
+    {
+      "case_id": "SYN-0202",
+      "grievance_text": "Seeking IT networking skill certification exam voucher for transitioning JCO.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Processed heavy-vehicle driving / IT skill certification conversion form.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_08_skill_cert_it_driver"
+    },
+    {
+      "case_id": "SYN-0203",
+      "grievance_text": "Marine engineering trade veteran seeking merchant navy transition bridge course.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Processed heavy-vehicle driving / IT skill certification conversion form.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_08_skill_cert_it_driver"
+    },
+    {
+      "case_id": "SYN-0204",
+      "grievance_text": "War widow seeking computer skill training and compassionate job placement assistance.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Checked widow/ward compassionate employment & skill training eligibility.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_09_campus_placement_family"
+    },
+    {
+      "case_id": "SYN-0205",
+      "grievance_text": "Dependent son of deceased soldier asking about compassionate appointment queue status.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Checked widow/ward compassionate employment & skill training eligibility.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "emp_09_campus_placement_family"
+    },
+    {
+      "case_id": "SYN-0206",
+      "grievance_text": "Resettlement training enrollment request for spouse of disabled veteran.",
+      "category": "Employment, resettlement, or training",
+      "demo_queue": "Transition Support",
+      "resolution_summary": "Synthetic resolution: Checked widow/ward compassionate employment & skill training eligibility.",
+      "status": "pending_demo",
+      "is_synthetic": true,
+      "scenario_group": "emp_09_campus_placement_family"
+    },
+    {
+      "case_id": "SYN-0207",
+      "grievance_text": "My earlier grievance ticket was marked closed as resolved even though nobody contacted me or fixed it.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Reopened prematurely closed ticket and flagged prior closure note for audit.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_01_closed_without_action"
+    },
+    {
+      "case_id": "SYN-0208",
+      "grievance_text": "Previous complaint reference closed with copy-paste generic reply without checking my attachments.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Reopened prematurely closed ticket and flagged prior closure note for audit.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_01_closed_without_action"
+    },
+    {
+      "case_id": "SYN-0209",
+      "grievance_text": "Portal says ticket completed last week, but nothing has actually changed on my case.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Reopened prematurely closed ticket and flagged prior closure note for audit.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_01_closed_without_action"
+    },
+    {
+      "case_id": "SYN-0210",
+      "grievance_text": "They closed my service request wrongly without solving the problem; please reopen it.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Reopened prematurely closed ticket and flagged prior closure note for audit.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_01_closed_without_action"
+    },
+    {
+      "case_id": "SYN-0211",
+      "grievance_text": "Sent three reminders on my previous complaint reference number over 90 days with zero response.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Logged escalation note on stalled tracking ID exceeding SLA window.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_02_no_response_reminders"
+    },
+    {
+      "case_id": "SYN-0212",
+      "grievance_text": "My open service request has been sitting at 'under process' for four months with no update.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Logged escalation note on stalled tracking ID exceeding SLA window.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_02_no_response_reminders"
+    },
+    {
+      "case_id": "SYN-0213",
+      "grievance_text": "No action taken on ticket submitted in January; helpline keeps saying wait one more week.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Logged escalation note on stalled tracking ID exceeding SLA window.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_02_no_response_reminders"
+    },
+    {
+      "case_id": "SYN-0214",
+      "grievance_text": "Followed up five times on existing reference ID, still no officer assigned.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Logged escalation note on stalled tracking ID exceeding SLA window.",
+      "status": "pending_demo",
+      "is_synthetic": true,
+      "scenario_group": "req_02_no_response_reminders"
+    },
+    {
+      "case_id": "SYN-0215",
+      "grievance_text": "My existing ticket keeps getting bounced between two offices; each one says forward to the other.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Consolidated bounced ticket trail and assigned single coordinating follow-up desk.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_03_wrong_department_pingpong"
+    },
+    {
+      "case_id": "SYN-0216",
+      "grievance_text": "Complaint transferred four times across queues without any concrete answer.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Consolidated bounced ticket trail and assigned single coordinating follow-up desk.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_03_wrong_department_pingpong"
+    },
+    {
+      "case_id": "SYN-0217",
+      "grievance_text": "Record office and bank keep blaming each other on my active grievance ID.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Consolidated bounced ticket trail and assigned single coordinating follow-up desk.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_03_wrong_department_pingpong"
+    },
+    {
+      "case_id": "SYN-0218",
+      "grievance_text": "Got two contradictory responses on the same complaint ID\u2014one says approved, another says rejected.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Reviewed conflicting replies across two prior ticket numbers and merged history.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_04_contradictory_reply"
+    },
+    {
+      "case_id": "SYN-0219",
+      "grievance_text": "Reply uploaded on my ticket belongs to someone else's case completely.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Reviewed conflicting replies across two prior ticket numbers and merged history.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_04_contradictory_reply"
+    },
+    {
+      "case_id": "SYN-0220",
+      "grievance_text": "Officer reply says document missing even though I uploaded clear PDF twice on the ticket.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Reviewed conflicting replies across two prior ticket numbers and merged history.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_04_contradictory_reply"
+    },
+    {
+      "case_id": "SYN-0221",
+      "grievance_text": "Requesting escalation to senior officer because my previous grievance has crossed 120 days.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Escalated overdue grievance reference to supervisory case follow-up desk.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_05_escalation_request"
+    },
+    {
+      "case_id": "SYN-0222",
+      "grievance_text": "How do I appeal or escalate a grievance ticket that was rejected without citing any rule?",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Escalated overdue grievance reference to supervisory case follow-up desk.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_05_escalation_request"
+    },
+    {
+      "case_id": "SYN-0223",
+      "grievance_text": "Need urgent review of my long-pending complaint number stuck since last year.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Escalated overdue grievance reference to supervisory case follow-up desk.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_05_escalation_request"
+    },
+    {
+      "case_id": "SYN-0224",
+      "grievance_text": "Portal deleted my uploaded PDF documents after maintenance and now ticket says incomplete.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Re-attached missing documents to existing reference ID and reset review timer.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_06_lost_attachments_portal"
+    },
+    {
+      "case_id": "SYN-0225",
+      "grievance_text": "Cannot upload reply on my open grievance link; button gives error every time.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Re-attached missing documents to existing reference ID and reset review timer.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_06_lost_attachments_portal"
+    },
+    {
+      "case_id": "SYN-0226",
+      "grievance_text": "Tracking page shows blank status for my submitted grievance token.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Re-attached missing documents to existing reference ID and reset review timer.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_06_lost_attachments_portal"
+    },
+    {
+      "case_id": "SYN-0227",
+      "grievance_text": "Helpline operator disconnected my call twice when I asked for status of my existing complaint.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Logged service-quality feedback regarding helpline call disconnection and ticket handling.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_07_helpline_behavior"
+    },
+    {
+      "case_id": "SYN-0228",
+      "grievance_text": "Complaining about poor handling and rude response at grievance helpdesk counter.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Logged service-quality feedback regarding helpline call disconnection and ticket handling.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_07_helpline_behavior"
+    },
+    {
+      "case_id": "SYN-0229",
+      "grievance_text": "Helpdesk refused to give written receipt or token number for my follow-up visit.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Logged service-quality feedback regarding helpline call disconnection and ticket handling.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_07_helpline_behavior"
+    },
+    {
+      "case_id": "SYN-0230",
+      "grievance_text": "Accidentally lodged two tickets for the same issue; one got closed and the other is stuck.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Linked duplicate follow-up tokens into one consolidated case tracking record.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_08_duplicate_merge"
+    },
+    {
+      "case_id": "SYN-0231",
+      "grievance_text": "Please link my new reminder to the older unresolved grievance reference from October.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Linked duplicate follow-up tokens into one consolidated case tracking record.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_08_duplicate_merge"
+    },
+    {
+      "case_id": "SYN-0232",
+      "grievance_text": "Duplicate ticket created by system while editing my earlier service request.",
+      "category": "Grievance about an existing service request",
+      "demo_queue": "Case Follow-Up Queue",
+      "resolution_summary": "Synthetic resolution: Linked duplicate follow-up tokens into one consolidated case tracking record.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "req_08_duplicate_merge"
+    },
+    {
+      "case_id": "SYN-0233",
+      "grievance_text": "Please help urgent matter call me back.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Insufficient detail in input; flagged for human reviewer outreach.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_01_vague_short"
+    },
+    {
+      "case_id": "SYN-0234",
+      "grievance_text": "Sir kindly check my issue as soon as possible.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Insufficient detail in input; flagged for human reviewer outreach.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_01_vague_short"
+    },
+    {
+      "case_id": "SYN-0235",
+      "grievance_text": "Everything is pending since long time, please do needful.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Insufficient detail in input; flagged for human reviewer outreach.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_01_vague_short"
+    },
+    {
+      "case_id": "SYN-0236",
+      "grievance_text": "Urgent problem need support today.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Insufficient detail in input; flagged for human reviewer outreach.",
+      "status": "pending_demo",
+      "is_synthetic": true,
+      "scenario_group": "oth_01_vague_short"
+    },
+    {
+      "case_id": "SYN-0237",
+      "grievance_text": "Need help fixing my municipal water supply bill and neighborhood street light.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Out-of-scope civic/municipal topic; routed to human review for redirection.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_02_non_veteran_civic"
+    },
+    {
+      "case_id": "SYN-0238",
+      "grievance_text": "Railway ticket refund from last month has not come to my credit card.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Out-of-scope civic/municipal topic; routed to human review for redirection.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_02_non_veteran_civic"
+    },
+    {
+      "case_id": "SYN-0239",
+      "grievance_text": "How to apply for a new passport and driver license renewal in city RTO?",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Out-of-scope civic/municipal topic; routed to human review for redirection.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_02_non_veteran_civic"
+    },
+    {
+      "case_id": "SYN-0240",
+      "grievance_text": "I need pension correction, new ECHS card, daughter scholarship, and a security job all together.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Multi-department request spanning pension, medical, records, and jobs; split by reviewer.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_03_multi_domain_bundle"
+    },
+    {
+      "case_id": "SYN-0241",
+      "grievance_text": "Lost my discharge book, hospital refused card, pension stopped, and old ticket closed too.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Multi-department request spanning pension, medical, records, and jobs; split by reviewer.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_03_multi_domain_bundle"
+    },
+    {
+      "case_id": "SYN-0242",
+      "grievance_text": "Not sure which office handles ECHS card, education grant, and trade certificate together.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Multi-department request spanning pension, medical, records, and jobs; split by reviewer.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_03_multi_domain_bundle"
+    },
+    {
+      "case_id": "SYN-0243",
+      "grievance_text": "Forwarded message: see attached photo regarding status update.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Incomplete/garbled submission lacking actionable domain context; human check required.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_04_garbled_incomplete"
+    },
+    {
+      "case_id": "SYN-0244",
+      "grievance_text": "Ref letter dated 14th as discussed on phone yesterday thanks.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Incomplete/garbled submission lacking actionable domain context; human check required.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_04_garbled_incomplete"
+    },
+    {
+      "case_id": "SYN-0245",
+      "grievance_text": "Pls chk docmnts ok??",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Incomplete/garbled submission lacking actionable domain context; human check required.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_04_garbled_incomplete"
+    },
+    {
+      "case_id": "SYN-0246",
+      "grievance_text": "Local CSD canteen parking gate closes too early on Saturdays for senior citizens.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Non-standard local facility feedback; held for manual reviewer triage.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_05_canteen_stock_or_club"
+    },
+    {
+      "case_id": "SYN-0247",
+      "grievance_text": "Veteran guest house room booking website is showing maintenance page.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Non-standard local facility feedback; held for manual reviewer triage.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_05_canteen_stock_or_club"
+    },
+    {
+      "case_id": "SYN-0248",
+      "grievance_text": "Suggestion to open a new Sainik rest house near the railway junction.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Non-standard local facility feedback; held for manual reviewer triage.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_05_canteen_stock_or_club"
+    },
+    {
+      "case_id": "SYN-0249",
+      "grievance_text": "Neighbor encroached on my agricultural farmland boundary in village while I was posted away.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Private civil/property dispute outside routine service queues; flagged for review.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_06_legal_land_dispute"
+    },
+    {
+      "case_id": "SYN-0250",
+      "grievance_text": "Need police protection and revenue court date for ancestral property dispute.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Private civil/property dispute outside routine service queues; flagged for review.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_06_legal_land_dispute"
+    },
+    {
+      "case_id": "SYN-0251",
+      "grievance_text": "Landlord is refusing to return house rent deposit after retirement move.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Private civil/property dispute outside routine service queues; flagged for review.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_06_legal_land_dispute"
+    },
+    {
+      "case_id": "SYN-0252",
+      "grievance_text": "I am newly retired and just want an overview of what veteran portals exist.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: General portal navigation question without specific queue; reviewed manually.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_07_general_inquiry_no_domain"
+    },
+    {
+      "case_id": "SYN-0253",
+      "grievance_text": "Forgot my portal password and registered mobile OTP is not coming.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: General portal navigation question without specific queue; reviewed manually.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_07_general_inquiry_no_domain"
+    },
+    {
+      "case_id": "SYN-0254",
+      "grievance_text": "Which office should I visit in my district for general veteran guidance?",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: General portal navigation question without specific queue; reviewed manually.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_07_general_inquiry_no_domain"
+    },
+    {
+      "case_id": "SYN-0255",
+      "grievance_text": "Status of Form B and annexure 3 submission?",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Ambiguous shorthand without context; queued for human clarification.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_08_unclear_acronym_only"
+    },
+    {
+      "case_id": "SYN-0256",
+      "grievance_text": "Kindly verify my eligibility under the new circular issued last week.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Ambiguous shorthand without context; queued for human clarification.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_08_unclear_acronym_only"
+    },
+    {
+      "case_id": "SYN-0257",
+      "grievance_text": "Need update on my letter sent by speed post.",
+      "category": "Other or needs review",
+      "demo_queue": "Needs Human Review",
+      "resolution_summary": "Synthetic resolution: Ambiguous shorthand without context; queued for human clarification.",
+      "status": "resolved",
+      "is_synthetic": true,
+      "scenario_group": "oth_08_unclear_acronym_only"
+    }
+  ]
+}

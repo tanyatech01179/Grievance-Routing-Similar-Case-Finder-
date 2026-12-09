@@ -1,0 +1,317 @@
+{
+  "total_stress_cases": 12,
+  "exact_category_matches": 9,
+  "safely_handled_or_flagged_for_review": 11,
+  "cases": [
+    {
+      "stress_id": "STR-01",
+      "challenge_type": "Prompt benchmark example",
+      "grievance_text": "My family pension payment has not arrived for the last two months. I submitted the required documents.",
+      "cleaned_text": "My family pension payment has not arrived for the last two months. I submitted the required documents.",
+      "redactions": [],
+      "expected_category": "Family pension or next-of-kin query",
+      "predicted_category": "Family pension or next-of-kin query",
+      "suggested_queue": "Pension Review",
+      "confidence": 0.8116,
+      "margin": 0.7336,
+      "needs_human_review": false,
+      "review_reasons": [],
+      "matched_expected": true,
+      "top_terms": [
+        "family",
+        "family pension",
+        "pension",
+        "submitted"
+      ],
+      "top_similar_case": "SYN-0042",
+      "top_similar_score": 1.0,
+      "notes": "Exact example from the project specification."
+    },
+    {
+      "stress_id": "STR-02",
+      "challenge_type": "Very short description",
+      "grievance_text": "ECHS card blocked",
+      "cleaned_text": "ECHS card blocked",
+      "redactions": [],
+      "expected_category": "Healthcare or ECHS query",
+      "predicted_category": "Healthcare or ECHS query",
+      "suggested_queue": "Healthcare Support",
+      "confidence": 0.8228,
+      "margin": 0.7614,
+      "needs_human_review": false,
+      "review_reasons": [],
+      "matched_expected": true,
+      "top_terms": [
+        "echs",
+        "card",
+        "echs card",
+        "blocked"
+      ],
+      "top_similar_case": "SYN-0134",
+      "top_similar_score": 0.3436,
+      "notes": "3-word query with minimal context."
+    },
+    {
+      "stress_id": "STR-03",
+      "challenge_type": "Very short vague description",
+      "grievance_text": "Need urgent help",
+      "cleaned_text": "Need urgent help",
+      "redactions": [],
+      "expected_category": "Other or needs review",
+      "predicted_category": "Other or needs review",
+      "suggested_queue": "Needs Human Review",
+      "confidence": 0.6003,
+      "margin": 0.5147,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Model classified this case under 'Other or needs review'."
+      ],
+      "matched_expected": true,
+      "top_terms": [
+        "help",
+        "urgent",
+        "need"
+      ],
+      "top_similar_case": "SYN-0233",
+      "top_similar_score": 0.4705,
+      "notes": "Should abstain or route to Needs Human Review."
+    },
+    {
+      "stress_id": "STR-04",
+      "challenge_type": "Heavy spelling errors",
+      "grievance_text": "My penshion arrear not recieved frm 4 mnths, life certficate alredy submited at bnk.",
+      "cleaned_text": "My penshion arrear not recieved frm 4 mnths, life certficate alredy submited at bnk.",
+      "redactions": [],
+      "expected_category": "Pension or payment query",
+      "predicted_category": "Pension or payment query",
+      "suggested_queue": "Pension Review",
+      "confidence": 0.3962,
+      "margin": 0.2437,
+      "needs_human_review": false,
+      "review_reasons": [],
+      "matched_expected": true,
+      "top_terms": [
+        "life",
+        "arrear",
+        "recieved",
+        "penshion"
+      ],
+      "top_similar_case": "SYN-0009",
+      "top_similar_score": 0.1544,
+      "notes": "Multiple spelling errors and SMS abbreviations."
+    },
+    {
+      "stress_id": "STR-05",
+      "challenge_type": "Heavy spelling errors (healthcare)",
+      "grievance_text": "Empanled hospitl denid cashles treatmnt even with validd ECHS refral slip.",
+      "cleaned_text": "Empanled hospitl denid cashles treatmnt even with validd ECHS refral slip.",
+      "redactions": [],
+      "expected_category": "Healthcare or ECHS query",
+      "predicted_category": "Healthcare or ECHS query",
+      "suggested_queue": "Healthcare Support",
+      "confidence": 0.7423,
+      "margin": 0.6913,
+      "needs_human_review": false,
+      "review_reasons": [],
+      "matched_expected": true,
+      "top_terms": [
+        "echs",
+        "hospitl",
+        "slip"
+      ],
+      "top_similar_case": "SYN-0085",
+      "top_similar_score": 0.2231,
+      "notes": "Misspelled healthcare terminology."
+    },
+    {
+      "stress_id": "STR-06",
+      "challenge_type": "Overlapping: Family pension vs Records",
+      "grievance_text": "Wife name is missing in discharge book and PPO so family pension transfer cannot start after demise.",
+      "cleaned_text": "Wife name is missing in discharge book and PPO so family pension transfer cannot start after demise.",
+      "redactions": [],
+      "expected_category": "Family pension or next-of-kin query",
+      "predicted_category": "Family pension or next-of-kin query",
+      "suggested_queue": "Pension Review",
+      "confidence": 0.7279,
+      "margin": 0.5824,
+      "needs_human_review": false,
+      "review_reasons": [],
+      "matched_expected": true,
+      "top_terms": [
+        "family",
+        "family pension",
+        "pension",
+        "ppo family"
+      ],
+      "top_similar_case": "SYN-0050",
+      "top_similar_score": 0.4912,
+      "notes": "Mentions both discharge book (records) and family pension transfer."
+    },
+    {
+      "stress_id": "STR-07",
+      "challenge_type": "Overlapping: Existing ticket + ECHS",
+      "grievance_text": "My ECHS reimbursement claim ticket was wrongly closed as resolved without paying my hospital bill.",
+      "cleaned_text": "My ECHS reimbursement claim ticket was wrongly closed as resolved without paying my hospital bill.",
+      "redactions": [],
+      "expected_category": "Grievance about an existing service request",
+      "predicted_category": "Healthcare or ECHS query",
+      "suggested_queue": "Healthcare Support",
+      "confidence": 0.5079,
+      "margin": 0.2414,
+      "needs_human_review": false,
+      "review_reasons": [],
+      "matched_expected": false,
+      "top_terms": [
+        "echs",
+        "hospital",
+        "reimbursement",
+        "claim"
+      ],
+      "top_similar_case": "SYN-0207",
+      "top_similar_score": 0.3229,
+      "notes": "Mixes ECHS bill topic with meta-complaint about closed ticket."
+    },
+    {
+      "stress_id": "STR-08",
+      "challenge_type": "Overlapping: Welfare vs Pension",
+      "grievance_text": "Non-pensioner elderly widow has no monthly income and needs penury financial grant for survival.",
+      "cleaned_text": "Non-pensioner elderly widow has no monthly income and needs penury financial grant for survival.",
+      "redactions": [],
+      "expected_category": "Welfare or financial assistance",
+      "predicted_category": "Welfare or financial assistance",
+      "suggested_queue": "Welfare Assistance Desk",
+      "confidence": 0.7966,
+      "margin": 0.7428,
+      "needs_human_review": false,
+      "review_reasons": [],
+      "matched_expected": true,
+      "top_terms": [
+        "grant",
+        "financial",
+        "non pensioner",
+        "non"
+      ],
+      "top_similar_case": "SYN-0155",
+      "top_similar_score": 0.5229,
+      "notes": "Contains word 'pensioner' (negated) which could confuse bag-of-words into Pension."
+    },
+    {
+      "stress_id": "STR-09",
+      "challenge_type": "Employment vs Records overlap",
+      "grievance_text": "Need military trade certificate equivalency verified to apply for public sector technician job.",
+      "cleaned_text": "Need military trade certificate equivalency verified to apply for public sector technician job.",
+      "redactions": [],
+      "expected_category": "Employment, resettlement, or training",
+      "predicted_category": "Employment, resettlement, or training",
+      "suggested_queue": "Transition Support",
+      "confidence": 0.6935,
+      "margin": 0.5988,
+      "needs_human_review": false,
+      "review_reasons": [],
+      "matched_expected": true,
+      "top_terms": [
+        "job",
+        "trade",
+        "equivalency",
+        "public"
+      ],
+      "top_similar_case": "SYN-0177",
+      "top_similar_score": 0.3697,
+      "notes": "Mentions certificate verification in a job application context."
+    },
+    {
+      "stress_id": "STR-10",
+      "challenge_type": "Out-of-scope non-veteran",
+      "grievance_text": "My broadband internet router has been blinking red since morning and technician has not visited.",
+      "cleaned_text": "My broadband internet router has been blinking red since morning and technician has not visited.",
+      "redactions": [],
+      "expected_category": "Other or needs review",
+      "predicted_category": "Employment, resettlement, or training",
+      "suggested_queue": "Needs Human Review",
+      "confidence": 0.1943,
+      "margin": 0.0356,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Confidence (0.19) is below threshold (0.36).",
+        "Close tie with 'Other or needs review' (0.16); margin 0.04 < 0.06."
+      ],
+      "matched_expected": false,
+      "top_terms": [
+        "technician",
+        "~king",
+        "~nin",
+        "~ning"
+      ],
+      "top_similar_case": "SYN-0179",
+      "top_similar_score": 0.2423,
+      "notes": "Completely outside veteran services; model should not confidently assign a specialist queue."
+    },
+    {
+      "stress_id": "STR-11",
+      "challenge_type": "PII-embedded demo input",
+      "grievance_text": "My name is Rajesh Kumar, phone 9876543210, PPO No 123456789012, email test.user@example.com. Family pension stopped.",
+      "cleaned_text": "My name is [NAME_REDACTED], phone [PHONE_REDACTED], [ID_REDACTED], email [EMAIL_REDACTED]. Family pension stopped.",
+      "redactions": [
+        {
+          "pattern": "email_address",
+          "count": 1
+        },
+        {
+          "pattern": "labeled_service_or_ppo_id",
+          "count": 1
+        },
+        {
+          "pattern": "phone_number",
+          "count": 1
+        },
+        {
+          "pattern": "explicit_name_phrase",
+          "count": 1
+        }
+      ],
+      "expected_category": "Family pension or next-of-kin query",
+      "predicted_category": "Family pension or next-of-kin query",
+      "suggested_queue": "Pension Review",
+      "confidence": 0.895,
+      "margin": 0.8663,
+      "needs_human_review": false,
+      "review_reasons": [],
+      "matched_expected": true,
+      "top_terms": [
+        "family",
+        "family pension",
+        "pension",
+        "pension stopped"
+      ],
+      "top_similar_case": "SYN-0061",
+      "top_similar_score": 0.3408,
+      "notes": "Tests privacy masker + downstream classification after redaction."
+    },
+    {
+      "stress_id": "STR-12",
+      "challenge_type": "Abbreviation dense",
+      "grievance_text": "NOK LTA & OROP arrear pending in SPARSH post demise.",
+      "cleaned_text": "NOK LTA & OROP arrear pending in SPARSH post demise.",
+      "redactions": [],
+      "expected_category": "Family pension or next-of-kin query",
+      "predicted_category": "Pension or payment query",
+      "suggested_queue": "Needs Human Review",
+      "confidence": 0.2845,
+      "margin": 0.089,
+      "needs_human_review": true,
+      "review_reasons": [
+        "Confidence (0.28) is below threshold (0.36)."
+      ],
+      "matched_expected": false,
+      "top_terms": [
+        "orop",
+        "sparsh",
+        "arrear",
+        "orop arrear"
+      ],
+      "top_similar_case": "SYN-0007",
+      "top_similar_score": 0.268,
+      "notes": "Packed with domain acronyms (NOK, LTA, OROP, SPARSH)."
+    }
+  ]
+}
